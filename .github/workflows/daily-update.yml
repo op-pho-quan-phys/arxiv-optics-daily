@@ -63,7 +63,7 @@ jobs:
           cp -R optics_daily _site/optics_daily
 
       - name: Upload Pages artifact
-        uses: actions/upload-pages-artifact@v3
+        uses: actions/upload-pages-artifact@v4
         with:
           path: _site
 
