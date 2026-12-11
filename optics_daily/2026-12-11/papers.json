@@ -1,0 +1,3096 @@
+[
+  {
+    "id": "2612.15640",
+    "category": "cond-mat",
+    "title": "Photogalvanic effect in Ising superconductors",
+    "abstract": "We develop a theory of the second-order electromagnetic response of a disordered Ising superconductor below the transition temperature. The model describes a monolayer transition metal dichalcogenide with trigonally warped bands, Ising spin-orbit coupling, short-range disorder, and an out-of-plane Zeeman field. We derive the Keldysh nonlinear sigma model for this system. The warping generates one additional term in the action, which is cubic in the gradients of the matrix field. We solve the self-consistency problem for the order parameter in the Zeeman field and obtain the current density to second order in the vector potential. The result describes the photogalvanic effect, second-harmonic generation, and the nonreciprocal superfluid density. The latter is related by thermodynamics to a magnetoelectric effect that is cubic in the supercurrent. The response is carried by thermally excited quasiparticles. We explore it over the whole phase diagram, which contains second-order and first-order transitions separated by a tricritical point. Near the second-order line the dependence on the Zeeman field is nonmonotonic. At low temperatures the response grows exponentially with the field and vanishes discontinuously at the first-order transition. The rectified current changes sign as a function of frequency and has a logarithmic singularity, which is regularized by depairing, including the depairing produced by the driving field.",
+    "url": "https://arxiv.org/abs/2612.15640",
+    "authors": [
+      {
+        "name": "Alex Levchenko"
+      }
+    ],
+    "subjects": "Superconductivity (cond-mat.supr-con)",
+    "author_count": 1,
+    "topics": [
+      "Nonlinear Optics"
+    ],
+    "topic_hits": {
+      "Nonlinear Optics": [
+        "harmonic generation"
+      ]
+    },
+    "featured_authors": [
+      {
+        "name": "Alex Levchenko"
+      }
+    ],
+    "summaries": {
+      "en": "The paper develops a Keldysh nonlinear sigma model for disordered Ising superconductors with trigonally warped bands, Ising spin-orbit coupling, and an out-of-plane Zeeman field, deriving the second-order electromagnetic response that describes the photogalvanic effect, second-harmonic generation, and a nonreciprocal superfluid density linked to a cubic-magnetoelectric effect and carried by thermally excited quasiparticles across a phase diagram with second- and first-order transitions separated by a tricritical point.",
+      "zh": "本文针对具有三重翘曲能带、Ising自旋轨道耦合和面外塞曼场的无序Ising超导体建立了Keldysh非线性sigma模型，导出了二阶电磁响应，用以描述光生伏打效应、二次谐波产生以及与三阶磁电效应相关的非互易超流密度，该响应由热激发的准粒子承载，并在包含由三临界点分隔的二阶和一阶相变的整个相图中进行了研究。",
+      "ja": "本論文は、三角ワーピングしたバンド、Isingスピン軌道結合、面直ゼーマン場をもつ無秩序なIsing超伝導体に対してKeldysh非線形シグマ模型を構築し、光起電力効果、第二高調波発生、および三次の磁気電気効果と関連する非相反超流動密度を記述する二次の電磁応答を導出し、それが熱励起された準粒子によって担われ、三臨界点で隔てられた二次および一次相転移を含む相図全体にわたって調べられることを示した。"
+    },
+    "summary_source": "deepseek"
+  },
+  {
+    "id": "2612.16147",
+    "category": "cond-mat",
+    "title": "Spin-Selective Floquet Topology and Anomalous Transverse Transport in Bicircularly Driven Honeycomb Antiferromagnets",
+    "abstract": "We investigate the control of spin-selective Floquet topology and anomalous transverse responses in a compensated honeycomb antiferromagnet illuminated by counter-rotating bichromatic circularly polarized light. The relative phase and amplitude of the second harmonic reshape the Floquet mass, causing the two staggered-exchange spin sectors to undergo distinct band inversions. Exact one-period evolution yields $C=0,1,2$ Chern phases, including two $C=1$ states in which opposite conserved spin sectors carry the chiral boundary channel. Valley-gap transitions, full-zone ribbon spectra, and quasienergy-gap winding calculations consistently characterize these topological sectors. We further study the anomalous Hall, Nernst, and thermal Hall response kernels of the light-dressed effective bands. Their spin- and valley-dependent profiles reveal how optical control redistributes Berry curvature, producing different finite-doping responses even for configurations with identical total Chern numbers. The low-temperature limits recover the Chern-band Hall and Wiedemann--Franz relations within the equilibrium-occupation approximation. These results link phase-controlled spin-selective topology to the geometric structure of transverse thermoelectric and thermal responses.",
+    "url": "https://arxiv.org/abs/2612.16147",
+    "authors": [
+      {
+        "name": "Mudasir Shah"
+      },
+      {
+        "name": "Laiba Saifullah"
+      },
+      {
+        "name": "Muzamil Shah"
+      }
+    ],
+    "subjects": "Mesoscale and Nanoscale Physics (cond-mat.mes-hall)",
+    "author_count": 3,
+    "topics": [
+      "Nonlinear Optics"
+    ],
+    "topic_hits": {
+      "Nonlinear Optics": [
+        "second harmonic"
+      ]
+    },
+    "featured_authors": [
+      {
+        "name": "Mudasir Shah"
+      },
+      {
+        "name": "Laiba Saifullah"
+      },
+      {
+        "name": "Muzamil Shah"
+      }
+    ],
+    "summaries": {
+      "en": "Counter-rotating bichromatic circularly polarized light in a compensated honeycomb antiferromagnet enables phase- and amplitude-controlled spin-selective Floquet Chern phases (C=0,1,2) whose spin- and valley-dependent Berry curvature redistribution yields distinct anomalous Hall, Nernst, and thermal Hall responses even at identical total Chern numbers.",
+      "zh": "在补偿蜂窝反铁磁体中，反向旋转的双色圆偏振光可通过调节二次谐波的相对相位和振幅实现对自旋选择性Floquet陈数相（C=0,1,2）的调控，其自旋与谷依赖的贝里曲率重分布即使在总陈数相同的情况下也会产生不同的反常霍尔、能斯特和热霍尔响应。",
+      "ja": "補償されたハニカム反強磁性体における逆回転二色円偏光は、第二高調波の相対位相と振幅を通じてスピン選択的Floquetチャーン相（C=0,1,2）を制御し、スピン・谷依存のベリー曲率再分布により全チャーン数が同一でも異なる異常ホール・ネルンスト・熱ホール応答を生み出す。"
+    },
+    "summary_source": "deepseek"
+  },
+  {
+    "id": "2612.16301",
+    "category": "cond-mat",
+    "title": "Orientation-dependent interfacial ferroelectricity coupled to superconductivity at LaAlO3/KTaO3 interfaces",
+    "abstract": "The coexistence and coupling of ferroelectricity and superconductivity may give rise to superconducting states with broken inversion symmetry, while the softening of polar optical phonon modes may enhance electron-phonon coupling and thereby promote superconductivity. Here, we report evidence for electric polarization in both LaAlO3/KTaO3(110) [LAO/KTO(110)] and LAO/KTO(111) interfaces, revealed by second-harmonic generation (SHG), piezoresponse force microscopy (PFM), and scanning transmission electron microscopy (STEM). More importantly, the polarization can be switched by a local electric field applied through the PFM tip, accompanied by a simultaneous hysteretic modulation of the electrical resistance. These observations are consistent with the presence of ferroelectric order at the LAO/KTO(110) and LAO/KTO(111) interfaces. In contrast, LAO/KTO(100) exhibits only a weak SHG signal and no detectable polarization switching under the same conditions, suggesting that its SHG response likely originates from interfacial inversion-symmetry breaking rather than ferroelectricity. The striking orientation dependence of ferroelectricity mirrors that of interfacial superconductivity, which emerges in LAO/KTO(110) and LAO/KTO(111) but remains undetected in LAO/KTO(100), suggesting an intimate connection between ferroelectricity and superconductivity at KTaO3 interfaces.",
+    "url": "https://arxiv.org/abs/2612.16301",
+    "authors": [
+      {
+        "name": "M.D. Dong"
+      },
+      {
+        "name": "M. Qin"
+      },
+      {
+        "name": "J.D. Xu"
+      },
+      {
+        "name": "X.X. Yang"
+      },
+      {
+        "name": "X.B. Cheng"
+      },
+      {
+        "name": "Q.M. Chen"
+      },
+      {
+        "name": "M. Zhang"
+      },
+      {
+        "name": "Y.W. Xie"
+      },
+      {
+        "name": "J. Wu"
+      }
+    ],
+    "subjects": "Superconductivity (cond-mat.supr-con)",
+    "author_count": 9,
+    "topics": [
+      "Nonlinear Optics",
+      "Optical Imaging"
+    ],
+    "topic_hits": {
+      "Nonlinear Optics": [
+        "harmonic generation"
+      ],
+      "Optical Imaging": [
+        "microscopy"
+      ]
+    },
+    "featured_authors": [
+      {
+        "name": "M.D. Dong"
+      },
+      {
+        "name": "M. Qin"
+      },
+      {
+        "name": "J.D. Xu"
+      },
+      {
+        "name": "M. Zhang"
+      },
+      {
+        "name": "Y.W. Xie"
+      },
+      {
+        "name": "J. Wu"
+      }
+    ],
+    "summaries": {
+      "en": "Second-harmonic generation, piezoresponse force microscopy, and scanning transmission electron microscopy reveal switchable electric polarization at LaAlO3/KTaO3(110) and (111) interfaces that is hysteretically coupled to electrical resistance, whereas LaAlO3/KTaO3(100) shows only weak inversion-symmetry-breaking response, mirroring the orientation dependence of interfacial superconductivity.",
+      "zh": "二次谐波产生、压电力显微镜和扫描透射电子显微镜揭示，LaAlO3/KTaO3(110)和(111)界面存在可切换电极化，且该极化与电阻呈滞回耦合，而LaAlO3/KTaO3(100)仅显示微弱的反演对称破缺响应，这与界面超导性的取向依赖性相一致。",
+      "ja": "第二高調波発生、圧電応答顕微鏡、走査透過電子顕微鏡により、LaAlO3/KTaO3(110)および(111)界面では電場で切り替え可能な分極が存在し抵抗とヒステリシス的に結合する一方、LaAlO3/KTaO3(100)では反転対称性の破れに起因する弱い応答のみが観測され、これは界面超伝導の面方位依存性と対応する。"
+    },
+    "summary_source": "deepseek"
+  },
+  {
+    "id": "2612.16308",
+    "category": "cond-mat",
+    "title": "Epitaxial Synthesis of a Complex Cubic Phase of FeMn",
+    "abstract": "The physical properties of materials are intimately linked to their crystal structures. Complex cubic structures featuring large unit cells and multiple crystallographically inequivalent sites are relatively rare in nature. In particular, a complex cubic structure containing 58 atoms per unit cell offers diverse local coordination environments, potentially giving rise to rich magnetic phases, strong magnetic frustration, and pronounced magnetic fluctuation. Here, we report the epitaxial growth of FeMn thin films on MgO(111) substrates by molecular beam epitaxy (MBE) and demonstrate the stabilization of a rare complex cubic phase of FeMn, as confirmed by atomic-resolution scanning transmission electron microscopy (STEM) and synchrotron X-ray diffraction. In contrast, FeMn films grown on LaSrAlO4(001) substrates exhibit two distinct crystallographic orientations of the same complex cubic phase, revealing the substrate-dependent epitaxial orientation of FeMn. The successful synthesis of complex cubic FeMn establishes a new material platform for exploring the interplay between structural complexity, electronic properties, and emergent magnetic phenomena.",
+    "url": "https://arxiv.org/abs/2612.16308",
+    "authors": [
+      {
+        "name": "Zhaoguogang Leng"
+      },
+      {
+        "name": "Xingyu Zheng"
+      },
+      {
+        "name": "Haiyang Yang"
+      },
+      {
+        "name": "Hao Shi"
+      },
+      {
+        "name": "Xu Zheng"
+      },
+      {
+        "name": "Yuanhe Sun"
+      },
+      {
+        "name": "Xiaolong Li"
+      },
+      {
+        "name": "Mingdong Dong"
+      },
+      {
+        "name": "Bo Du"
+      },
+      {
+        "name": "Guangyu Xi"
+      },
+      {
+        "name": "Zhihong Pang"
+      },
+      {
+        "name": "Jindan Xu"
+      },
+      {
+        "name": "Xiaoxia Yang"
+      },
+      {
+        "name": "Junkai Sun"
+      },
+      {
+        "name": "Xiao Gu"
+      },
+      {
+        "name": "Yao Yang"
+      },
+      {
+        "name": "Jie Wu"
+      }
+    ],
+    "subjects": "Materials Science (cond-mat.mtrl-sci)",
+    "author_count": 17,
+    "topics": [
+      "Optical Imaging"
+    ],
+    "topic_hits": {
+      "Optical Imaging": [
+        "microscopy"
+      ]
+    },
+    "featured_authors": [
+      {
+        "name": "Zhaoguogang Leng"
+      },
+      {
+        "name": "Xingyu Zheng"
+      },
+      {
+        "name": "Haiyang Yang"
+      },
+      {
+        "name": "Xiao Gu"
+      },
+      {
+        "name": "Yao Yang"
+      },
+      {
+        "name": "Jie Wu"
+      }
+    ],
+    "summaries": {
+      "en": "Epitaxial growth of FeMn thin films on MgO(111) by molecular beam epitaxy stabilizes a rare complex cubic phase with 58 atoms per unit cell, confirmed by atomic-resolution STEM and synchrotron X-ray diffraction, while films on LaSrAlO4(001) show two crystallographic orientations of the same phase, establishing a new platform for exploring structure-magnetism interplay.",
+      "zh": "通过分子束外延在MgO(111)衬底上外延生长FeMn薄膜，稳定了一种每个晶胞含58个原子的稀有复杂立方相，并经原子分辨STEM和同步辐射X射线衍射证实，而在LaSrAlO4(001)衬底上的薄膜则呈现同一复杂立方相的两种不同晶体取向，为探索结构复杂性与磁性现象之间的相互作用建立了新平台。",
+      "ja": "分子線エピタキシーによりMgO(111)基板上にFeMn薄膜をエピタキシャル成長させることで、単位格子あたり58原子を含む希少な複雑立方相が安定化することを原子分解能STEMと放射光X線回折で確認し、一方LaSrAlO4(001)基板上の薄膜では同じ複雑立方相の二つの結晶方位が現れ、構造複雑性と磁性現象の相互作用を探る新たな物質プラットフォームを確立した。"
+    },
+    "summary_source": "deepseek"
+  },
+  {
+    "id": "2612.16396",
+    "category": "cond-mat",
+    "title": "Mechanical and Structural Properties of Ultra-Low-Density Silica Aerogels Prepared by a Thermally Assisted One-Step TMOS Route",
+    "abstract": "Silica aerogels are relevant for diverse applications particularly studies of superfluid $^3$He imbibed within that require detailed control and characterization of the aerogel growth. This is the motivation for the present study. A thermally assisted one-step TMOS route was used to fabricate monolithic silica aerogels with porosities ranging from 99.05\\% to 99.79\\%. Separate small-volume vial tests showed that heating shortened gelation time from several days to several hours, providing a practical basis for the thermal processing of highly dilute wet gels. As the aerogel density decreased from 20.9 to 4.6 mg/cm$^3$, we find that the Young's modulus decreased from 3.51 to 0.16 kPa. At lower densities, scanning electron microscopy (SEM) revealed a more open and coarser morphology accompanied by a decrease in nitrogen-accessible surface area while small-angle X-ray scattering (SAXS) showed the mass-fractal character of the silica networks. At a nearly fixed porosity of approximately 99.07\\%, variations in processing temperature, base-catalyst loading, and processing period produced distinct changes in mechanical and structural properties, with moduli changing from 3.51 to 29.5 kPa. The lack of consistent correlations among modulus, BET surface area, and mass-fractal dimension indicates that mechanical stiffness is sensitive to synthesis-dependent variations, not fully captured by these parameters.",
+    "url": "https://arxiv.org/abs/2612.16396",
+    "authors": [
+      {
+        "name": "Daehan Park"
+      },
+      {
+        "name": "John Scott"
+      },
+      {
+        "name": "Kiran Prakriya"
+      },
+      {
+        "name": "Ximing Yuan"
+      },
+      {
+        "name": "William P. Halperin"
+      }
+    ],
+    "subjects": "Materials Science (cond-mat.mtrl-sci)",
+    "author_count": 5,
+    "topics": [
+      "Optical Imaging"
+    ],
+    "topic_hits": {
+      "Optical Imaging": [
+        "microscopy"
+      ]
+    },
+    "featured_authors": [
+      {
+        "name": "Daehan Park"
+      },
+      {
+        "name": "John Scott"
+      },
+      {
+        "name": "Kiran Prakriya"
+      },
+      {
+        "name": "Ximing Yuan"
+      },
+      {
+        "name": "William P. Halperin"
+      }
+    ],
+    "summaries": {
+      "en": "Thermally assisted one-step TMOS synthesis produced monolithic silica aerogels with porosities of 99.",
+      "zh": "采用热辅助一步TMOS法制备了孔隙率99.",
+      "ja": "熱支援一段階TMOS法により空隙率99."
+    },
+    "summary_source": "deepseek"
+  },
+  {
+    "id": "2612.16484",
+    "category": "cond-mat",
+    "title": "Symmetry-driven Multipiezo Effect with Five Coexisting Responses in Janus Cr2XYO Altermagnets",
+    "abstract": "First-principles calculations show that Janus Cr2XYO (X/Y = S, Se, Te) monolayers, which are thermally, dynamically, and mechanically stable and retain the Neel antiferromagnetic order together with the nonrelativistic spin splitting, combine five responses, namely piezovalley, piezomagnetism, piezoelectricity, piezomagneto-optics, and piezo-Hall, all governed by a single uniaxial strain. The C4zT symmetry of the P4'm'm magnetic space group keeps the X and Y valleys degenerate, and the uniaxial strain removes this symmetry and produces a valley polarization of up to 272 meV in Cr2STeO. With hole doping, the same strain saturates the net magnetization at 0.02 uB per unit cell in Cr2SeTeO, the saturation efficiency being governed by the valence-band spin splitting (767 meV) rather than by the valley polarization alone. Janus formation breaks the out-of-plane mirror and spatial-inversion symmetries, yielding an intrinsic out-of-plane polarization with e31 = 90.26 pC/m and d31 = 0.81 pm/V in Cr2STeO. Most importantly, the diagonal mirror and C4zT forbid both the magneto-optical and anomalous Hall channels at zero strain; uniaxial strain lowers the magnetic group to Pm'm'2 and opens both channels, with polar Kerr rotations of 44.9-63.6 mdeg and anomalous Hall conductivities of 151-302 S cm-1. Because all five responses originate from the same symmetry breaking, they are programmable along a single strain path.",
+    "url": "https://arxiv.org/abs/2612.16484",
+    "authors": [
+      {
+        "name": "Kai Cheng"
+      },
+      {
+        "name": "Liuzhen He"
+      },
+      {
+        "name": "Sandong Guo"
+      },
+      {
+        "name": "Yan Su"
+      },
+      {
+        "name": "Xue Jiang"
+      },
+      {
+        "name": "Jijun Zhao"
+      }
+    ],
+    "subjects": "Materials Science (cond-mat.mtrl-sci)",
+    "author_count": 6,
+    "topics": [
+      "Nonlinear Optics"
+    ],
+    "topic_hits": {
+      "Nonlinear Optics": [
+        "kerr"
+      ]
+    },
+    "featured_authors": [
+      {
+        "name": "Kai Cheng"
+      },
+      {
+        "name": "Liuzhen He"
+      },
+      {
+        "name": "Sandong Guo"
+      },
+      {
+        "name": "Yan Su"
+      },
+      {
+        "name": "Xue Jiang"
+      },
+      {
+        "name": "Jijun Zhao"
+      }
+    ],
+    "summaries": {
+      "en": "First-principles calculations demonstrate that Janus Cr2XYO altermagnet monolayers host five coexisting piezo responses—piezovalley, piezomagnetism, piezoelectricity, piezomagneto-optics, and piezo-Hall—all driven and programmable by a single uniaxial strain that breaks the C4zT symmetry.",
+      "zh": "第一性原理计算表明，Janus Cr2XYO 交变磁单层可同时具备压谷、压磁、压电、压磁光和压霍尔五种压致响应，它们均由同一单轴应变破坏 C4zT 对称性所驱动并可沿单一应变路径编程调控。",
+      "ja": "第一原理計算により、Janus Cr2XYOオルタマグネット単層は圧谷・圧磁気・圧電・圧磁気光学・圧ホールという5つの応答を共存させ、いずれもC4zT対称性を破る単一の一軸歪みによって駆動され、その一つの歪み経路に沿ってプログラム可能であることが示された。"
+    },
+    "summary_source": "deepseek"
+  },
+  {
+    "id": "2612.16598",
+    "category": "cond-mat",
+    "title": "Cooperative optical probing of magnetic polymorphism in A-type layered antiferromagnets",
+    "abstract": "Layered antiferromagnets provide a unique platform for exploring magnetic polymorphism arising from the layer degree of freedom, where increasing layer number leads to a rapidly expanding landscape of layer-dependent magnetic configurations. Identifying these magnetic polymorphs is essential for understanding the microscopic origin of magnetic switching, symmetry breaking, and emergent functionalities in layered magnets. Here, we show that cooperative optical probing by combining the magneto-optical Kerr effect (MOKE) and second-harmonic generation (SHG) enables the detection of magnetic polymorphism in A-type layered antiferromagnets. Through effective-model analysis and first-principles calculations, we demonstrate that MOKE selectively probes the net magnetization, whereas SHG provides complementary information on layer-dependent magnetic configurations due to its sensitivity on symmetry. Applying this approach to few-layer CrSBr, we show that distinct magnetic polymorphs exhibit unique optical fingerprints and can be identified by combining of these two optical responses. Our work establishes an order-parameter-selective optical strategy for decoding layer-dependent magnetic states in van der Waals antiferromagnets.",
+    "url": "https://arxiv.org/abs/2612.16598",
+    "authors": [
+      {
+        "name": "Hang Zhou"
+      },
+      {
+        "name": "Jie Hou"
+      },
+      {
+        "name": "Zi-Hao Feng"
+      },
+      {
+        "name": "Peng Li"
+      },
+      {
+        "name": "Wenjian Lu"
+      },
+      {
+        "name": "Yuping Sun"
+      },
+      {
+        "name": "Rui-Chun Xiao"
+      },
+      {
+        "name": "Ding-Fu Shao"
+      }
+    ],
+    "subjects": "Materials Science (cond-mat.mtrl-sci)",
+    "author_count": 8,
+    "topics": [
+      "Nonlinear Optics"
+    ],
+    "topic_hits": {
+      "Nonlinear Optics": [
+        "harmonic generation",
+        "kerr"
+      ]
+    },
+    "featured_authors": [
+      {
+        "name": "Hang Zhou"
+      },
+      {
+        "name": "Jie Hou"
+      },
+      {
+        "name": "Zi-Hao Feng"
+      },
+      {
+        "name": "Yuping Sun"
+      },
+      {
+        "name": "Rui-Chun Xiao"
+      },
+      {
+        "name": "Ding-Fu Shao"
+      }
+    ],
+    "summaries": {
+      "en": "Combining magneto-optical Kerr effect and second-harmonic generation provides complementary, order-parameter-selective optical fingerprints that enable identification of layer-dependent magnetic polymorphs in A-type layered antiferromagnets such as few-layer CrSBr.",
+      "zh": "结合磁光克尔效应与二次谐波产生这两种互补的顺序参数选择性光学指纹，能够识别A型层状反铁磁体（如少层CrSBr）中依赖于层数的磁性多态。",
+      "ja": "磁気光学カー効果と第二高調波発生を組み合わせることで、秩序変数選択的な相補的光学指紋が得られ、少数層CrSBrなどのA型層状反強磁性体における層依存の磁気多形を識別できる。"
+    },
+    "summary_source": "deepseek"
+  },
+  {
+    "id": "2612.16648",
+    "category": "cond-mat",
+    "title": "Fine Structures in Bragg Scattering",
+    "abstract": "Fine structures emerge in Bragg scattering of matter-waves by entangling the longitudinal- and transversal motion in laser beams. Flashing-on two interfering laser beams creates a light-grating for ultracold matter-waves. The light-grating forms an optical potential, which factorizes into a longitudinal standing-wave times a transversal envelope. This potential is not-separable. After the Bragg-pulse, the two dominant longitudinal diffraction orders $\\pm k$ are entangled with the transversal motion, featuring a four-fold splitting of the wave-packets. This causes anomalous tilts, shifts and distortions in the outgoing diffraction wavelets, akin to the optical Goos-Hänchen effect. Repetitions of $M$ Bragg-pulses lead to a geometric progression of this splitting $\\sim 4^M$ and will affect long-time and large-momentum-transfer interferometry.",
+    "url": "https://arxiv.org/abs/2612.16648",
+    "authors": [
+      {
+        "name": "Abhay Mishra"
+      },
+      {
+        "name": "Adam Abdalla"
+      },
+      {
+        "name": "Oleksandr V. Marchukov"
+      },
+      {
+        "name": "Simon Kanthak"
+      },
+      {
+        "name": "Markus Krutzik"
+      },
+      {
+        "name": "Sven Abend"
+      },
+      {
+        "name": "Ernst M. Rasel"
+      },
+      {
+        "name": "Reinhold Walser"
+      }
+    ],
+    "subjects": "Quantum Gases (cond-mat.quant-gas) ; Atomic Physics (physics.atom-ph); Quantum Physics (quant-ph)",
+    "author_count": 8,
+    "topics": [
+      "Other Optics"
+    ],
+    "topic_hits": {
+      "Other Optics": [
+        "laser",
+        "optical"
+      ]
+    },
+    "featured_authors": [
+      {
+        "name": "Abhay Mishra"
+      },
+      {
+        "name": "Adam Abdalla"
+      },
+      {
+        "name": "Oleksandr V. Marchukov"
+      },
+      {
+        "name": "Sven Abend"
+      },
+      {
+        "name": "Ernst M. Rasel"
+      },
+      {
+        "name": "Reinhold Walser"
+      }
+    ],
+    "summaries": {
+      "en": "Flashing two interfering laser beams creates a non-separable light-grating potential for ultracold matter-waves whose longitudinal standing-wave and transversal envelope entangle the ±k Bragg diffraction orders with transversal motion, producing four-fold wave-packet splitting that causes anomalous tilts, shifts, and distortions akin to the optical Goos-Hänchen effect, with M pulses yielding a ∼4^M geometric progression relevant to long-time and large-momentum-transfer interferometry.",
+      "zh": "闪现两束干涉激光为超冷物质波创建不可分离的光栅势，其纵向驻波与横向包络使±k布拉格衍射级与横向运动纠缠，产生四重波包分裂，导致类似光学古斯-汉欣效应的异常倾斜、偏移和畸变，且M次脉冲给出约4^M的几何级数增长，影响长时间和大动量转移干涉测量。",
+      "ja": "干渉する2本のレーザービームをフラッシュ点灯すると超低温物質波に対する非分離型の光格子ポテンシャルが形成され、縦方向定在波と横方向包絡線の結合により±kのブラッグ回折次数が横方向運動とエンタングルして4重の波束分裂が生じ、光学グース・ヘンシェン効果に似た異常な傾き・シフト・歪みを引き起こし、M回のパルスで約4^Mの等比級数的増大となって長時間・大運動量移動干渉計に影響する。"
+    },
+    "summary_source": "deepseek"
+  },
+  {
+    "id": "2612.16650",
+    "category": "cond-mat",
+    "title": "Electron self-interaction potential near an interface with dielectric contrast",
+    "abstract": "An electron located near a heterointerface with a discontinuity in the dielectric permittivity experiences an additional polarization interaction, which at large distances is described by the classical image potential. A formal extension of this continuum result to atomic distances, however, leads to an unphysical singularity of the self-interaction potential. In this work, a microscopic model of spatially nonlocal polarization is proposed, in which the medium is represented by a lattice of localized polarizable elements with a finite spatial extent of the charge density. For a homogeneous medium, an analytical expression for the nonlocal dielectric permittivity is obtained, whereas for systems with planar and spherical boundaries the induced-charge distribution and the electron self-interaction potential are calculated numerically. It is shown that far from the interface the results approach the macroscopic image potentials, whereas at distances of the order of the microscopic nonlocality scale $\\sigma$ the self-interaction potential remains finite. Thus, the bulk values of the dielectric permittivity determine the long-range asymptotics, while the short-range behavior depends on the spatial structure of the polarization response. On the basis of the calculated self-interaction-potential profile, the surface parameter $W$ entering the effective boundary conditions for the envelope function is determined, and the characteristic width of the interface region is shown to be of the order of $\\sigma$. The obtained self-interaction potential can be regarded as a model local description of the polarization part of the interface-induced electron self-energy.",
+    "url": "https://arxiv.org/abs/2612.16650",
+    "authors": [
+      {
+        "name": "S. S. Zamolotskikh"
+      },
+      {
+        "name": "Y. M. Beltukov"
+      },
+      {
+        "name": "A. V. Rodina"
+      }
+    ],
+    "subjects": "Mesoscale and Nanoscale Physics (cond-mat.mes-hall)",
+    "author_count": 3,
+    "topics": [
+      "Optical Materials"
+    ],
+    "topic_hits": {
+      "Optical Materials": [
+        "permittivity"
+      ]
+    },
+    "featured_authors": [
+      {
+        "name": "S. S. Zamolotskikh"
+      },
+      {
+        "name": "Y. M. Beltukov"
+      },
+      {
+        "name": "A. V. Rodina"
+      }
+    ],
+    "summaries": {
+      "en": "A microscopic nonlocal polarization model shows that an electron's self-interaction potential near a dielectric interface stays finite at atomic-scale distances while recovering the classical image potential at long range, with bulk permittivity setting the asymptotics and the short-range behavior set by the polarization response's spatial structure.",
+      "zh": "一个微观非局域极化模型表明，电子在介电界面附近的自相互作用势在原子尺度距离上保持有限，而在远距离处恢复为经典镜像势，其中体介电常数决定长程渐近行为，短程行为则由极化响应的空间结构决定。",
+      "ja": "微視的な非局所分極モデルにより、誘電体界面近傍の電子の自己相互作用ポテンシャルは原子スケールの距離でも有限に留まり、長距離では古典的鏡像ポテンシャルに近づくことが示され、長距離漸近挙動はバルクの誘電率が、短距離挙動は分極応答の空間構造が決定する。"
+    },
+    "summary_source": "deepseek"
+  },
+  {
+    "id": "2612.16659",
+    "category": "cond-mat",
+    "title": "Emergent Axion Response in Topological Insulators at Finite Temperature and Chemical Potential",
+    "abstract": "We analyze the finite-temperature and finite-chemical-potential electromagnetic response of three-dimensional topological and magnetic axion insulators with complex bulk Dirac mass. Away from neutrality, a local unitary symmetry removes all higher Landau levels from the $\\theta$-odd static Středa response at arbitrary $(T, \\mu)$ and depth profile $m_5(z)$, while time reversal eliminates the $\\theta$-even derivative as $B_z \\to 0$. At zero temperature, we obtain a branch-free arctangent law above the bulk gap and predict a gate-induced sign reversal inside $|m_5| < |\\mu| < |m|$ isolating the bulk-continuum offset $-\\epsilon/(2\\pi)$. We also derive the exact $(3+1)$-dimensional half-space optical Hall conductivity, recovering gapped static--optical equality, and outline the resulting theoretical signatures and conceptual probes across static charging, magneto-optics, finite-thickness caps, and dynamical axion responses.",
+    "url": "https://arxiv.org/abs/2612.16659",
+    "authors": [
+      {
+        "name": "Claudio Corianò"
+      },
+      {
+        "name": "Rajesh R. Parwani"
+      }
+    ],
+    "subjects": "Mesoscale and Nanoscale Physics (cond-mat.mes-hall) ; High Energy Physics - Theory (hep-th)",
+    "author_count": 2,
+    "topics": [
+      "Other Optics"
+    ],
+    "topic_hits": {
+      "Other Optics": [
+        "optical",
+        "optics"
+      ]
+    },
+    "featured_authors": [
+      {
+        "name": "Claudio Corianò"
+      },
+      {
+        "name": "Rajesh R. Parwani"
+      }
+    ],
+    "summaries": {
+      "en": "The paper analyzes the finite-temperature and finite-chemical-potential electromagnetic response of three-dimensional topological and magnetic axion insulators with complex bulk Dirac mass, showing that a local unitary symmetry removes higher Landau levels from the θ-odd static Středa response and predicting a gate-induced sign reversal inside |m5| < |μ| < |m| that isolates the bulk-continuum offset −ε/(2π), along with deriving the exact (3+1)-dimensional half-space optical Hall conductivity.",
+      "zh": "本文分析了具有复体格点狄拉克质量的三维拓扑与磁性轴子绝缘体在有限温度和有限化学势下的电磁响应，表明局域幺正对称性会从θ-奇静态Středa响应中移除所有更高朗道能级，并预言在|m5| < |μ| < |m|内出现由门电压诱导的符号反转以分离体连续谱偏移−ε/(2π)，同时推导了精确的(3+1)维半空间光学霍尔电导率。",
+      "ja": "本論文は、複素バルクDirac質量を持つ三次元トポロジカルおよび磁気アクシオン絶縁体の有限温度・有限化学ポテンシャルにおける電磁応答を解析し、局所ユニタリ対称性がθ-奇静的Středa応答から高次ランダウ準位を除去することを示し、|m5| < |μ| < |m|内でゲート誘起の符号反転がバルク連続体オフセット−ε/(2π)を分離することを予測するとともに、厳密な(3+1)次元半空間光学ホール伝導率を導出した。"
+    },
+    "summary_source": "deepseek"
+  },
+  {
+    "id": "2612.16812",
+    "category": "cond-mat",
+    "title": "Evidence for an Intrinsic Full Superconducting Gap with Finite In-Gap Spectral Weight in Kagome CsV$_3$Sb$_5$",
+    "abstract": "Whether the superconducting gap in kagome CsV$_3$Sb$_5$ has nodes remains debated. We address this question using scanning tunneling microscopy at a base temperature of 5~mK, with an instrumental energy resolution better than 20~$\\upmu$eV. Clean crystals from a growth batch with a residual resistivity ratio (RRR) of 323 show a flat, U-shaped gap with a zero-bias conductance of 4.5\\% of its value at $-1$~mV. At isolated Sb vacancies in the V--Sb plane, the gap remains open while the weak shoulders near $\\pm0.47$~mV are suppressed. A lower-RRR sample shows a V-shaped spectrum and a higher normalized zero-bias conductance of 17\\%, yet retains the same 0.29~meV coherence peak. These observations support a nodeless gap in clean CsV$_3$Sb$_5$. In a separate test for a proposed pair-density wave, we detect no signature of descendant bidirectional $4\\times4$ charge order in the topograph or the $dI/dV$ maps at $\\pm0.15$~mV. Detection thresholds range from 0.3 to 0.6 times the $2\\times2$ charge-density-wave amplitude, depending on the map and wave-vector family.",
+    "url": "https://arxiv.org/abs/2612.16812",
+    "authors": [
+      {
+        "name": "Qiangtao Sui"
+      },
+      {
+        "name": "Zhan Wang"
+      },
+      {
+        "name": "Jin-Tao Jin"
+      },
+      {
+        "name": "Xiutong Deng"
+      },
+      {
+        "name": "Kun Jiang"
+      },
+      {
+        "name": "Yi Zhou"
+      },
+      {
+        "name": "Youguo Shi"
+      },
+      {
+        "name": "Dong Chen"
+      },
+      {
+        "name": "Jiandi Zhang"
+      },
+      {
+        "name": "Shuheng Pan"
+      }
+    ],
+    "subjects": "Superconductivity (cond-mat.supr-con) ; Strongly Correlated Electrons (cond-mat.str-el)",
+    "author_count": 10,
+    "topics": [
+      "Optical Imaging"
+    ],
+    "topic_hits": {
+      "Optical Imaging": [
+        "microscopy"
+      ]
+    },
+    "featured_authors": [
+      {
+        "name": "Qiangtao Sui"
+      },
+      {
+        "name": "Zhan Wang"
+      },
+      {
+        "name": "Jin-Tao Jin"
+      },
+      {
+        "name": "Dong Chen"
+      },
+      {
+        "name": "Jiandi Zhang"
+      },
+      {
+        "name": "Shuheng Pan"
+      }
+    ],
+    "summaries": {
+      "en": "Scanning tunneling microscopy at 5 mK on clean kagome CsV3Sb5 crystals reveals a flat, U-shaped, nodeless superconducting gap with finite in-gap spectral weight and no evidence of a proposed bidirectional 4x4 charge order.",
+      "zh": "在5 mK下对洁净的笼目CsV3Sb5晶体进行扫描隧道显微镜测量，观察到平坦的U型无节点超导能隙以及有限的隙内谱权重，并且未发现所提出的双向4×4电荷序的证据。",
+      "ja": "5 mKでの走査トンネル顕微鏡測定により、清浄なカゴメ格子CsV3Sb5結晶では平坦なU字型のノードのない超伝導ギャップと有限のギャップ内スペクトル重みが観測され、提案された双方向4×4電荷秩序の証拠は見られなかった。"
+    },
+    "summary_source": "deepseek"
+  },
+  {
+    "id": "2612.16822",
+    "category": "cond-mat",
+    "title": "Altermagnetic Superlattice: Imaging Real-Space Spin Signatures",
+    "abstract": "Altermagnetism is characterized by distinctive momentum-dependent spin splitting, yet identifying its real-space signatures in two-dimensional materials remains challenging. In this Letter, we show that the momentum-dependent spin splitting can be converted into a mesoscopic real-space fingerprint by subjecting the altermagnet to an electrostatic superlattice potential. For a $d$-wave altermagnet, the spin-polarized local density of states exhibits a characteristic $d$-wave spatial pattern within each supercell. This mesoscopic pattern offers a new route to identifying altermagnetic order by spin-polarized scanning tunneling microscopy without resolving the atomic-scale magnetic sublattices. Beyond this equilibrium spin signature, local spin photocurrents can be induced in the altermagnetic superlattice by spatially uniform illumination. Depending on the light polarization, these spin photocurrents form distinct spatial textures, including novel nanoscale vortices. Our results therefore establish artificial superlattices as a platform for real-space identification of altermagnetic order and optical control of spin-current textures.",
+    "url": "https://arxiv.org/abs/2612.16822",
+    "authors": [
+      {
+        "name": "Xing-Yao Guo"
+      },
+      {
+        "name": "Xizhi Fu"
+      },
+      {
+        "name": "Jin-Xin Hu"
+      }
+    ],
+    "subjects": "Mesoscale and Nanoscale Physics (cond-mat.mes-hall)",
+    "author_count": 3,
+    "topics": [
+      "Optical Imaging"
+    ],
+    "topic_hits": {
+      "Optical Imaging": [
+        "microscopy"
+      ]
+    },
+    "featured_authors": [
+      {
+        "name": "Xing-Yao Guo"
+      },
+      {
+        "name": "Xizhi Fu"
+      },
+      {
+        "name": "Jin-Xin Hu"
+      }
+    ],
+    "summaries": {
+      "en": "This Letter shows that an electrostatic superlattice potential converts the momentum-dependent spin splitting of a d-wave altermagnet into a characteristic d-wave spatial pattern in the spin-polarized local density of states, enabling real-space identification of altermagnetic order via spin-polarized scanning tunneling microscopy and, under uniform illumination, producing polarization-dependent spin photocurrent textures including nanoscale vortices.",
+      "zh": "本文表明，静电超晶格势可将d波交变磁体的动量依赖自旋劈裂转化为自旋极化局域态密度中特征性的d波空间图案，从而无需分辨原子尺度磁子晶格即可通过自旋极化扫描隧道显微镜在实空间识别交变磁序，并在均匀光照下产生依赖光偏振的、包括纳米尺度涡旋在内的自旋光电流空间织构。",
+      "ja": "本論文は、静電的超格子ポテンシャルがd波アルターマグネットの運動量依存スピン分裂をスピン偏極局所状態密度の特徴的なd波空間パターンに変換し、原子スケールの磁気副格子を分解せずにスピン偏極走査トンネル顕微鏡でアルターマグネット秩序を実空間同定できること、さらに均一照明下で光偏光に依存したナノスケール渦を含むスピン光電流の空間テクスチャーを生じることを示す。"
+    },
+    "summary_source": "deepseek"
+  },
+  {
+    "id": "2612.16934",
+    "category": "cond-mat",
+    "title": "Quantum metrology with time-reversed interactions in Rydberg atom arrays",
+    "abstract": "Many-body dynamics can generate quantum entanglement, yet the resulting complex correlations make this resource challenging to harness efficiently for quantum technologies. Here, we realize time reversal of many-body dynamics in programmable arrays of dipolar-interacting Rydberg atoms by coherently switching between two spin encodings with opposite exchange interactions. As a metrological application, we show that reversing the dynamics prior to measurement enables access to additional signal information encoded in spin correlations. By characterizing both the signal response and its fluctuations, we demonstrate enhanced metrological sensitivity with reduced susceptibility to experimental imperfections. Our work establishes reversible control of dipolar interactions as a tool for exploring quantum correlations and many-body dynamics in neutral atom arrays.",
+    "url": "https://arxiv.org/abs/2612.16934",
+    "authors": [
+      {
+        "name": "Qian Liang"
+      },
+      {
+        "name": "Chenxi Huang"
+      },
+      {
+        "name": "Mingsheng Tian"
+      },
+      {
+        "name": "Ruiyu Li"
+      },
+      {
+        "name": "Ethan Springhorn"
+      },
+      {
+        "name": "Matthew A. Krebs"
+      },
+      {
+        "name": "Bryce Gadway"
+      }
+    ],
+    "subjects": "Quantum Gases (cond-mat.quant-gas) ; Atomic Physics (physics.atom-ph); Quantum Physics (quant-ph)",
+    "author_count": 7,
+    "topics": [
+      "AMO Physics"
+    ],
+    "topic_hits": {
+      "AMO Physics": [
+        "neutral atom",
+        "rydberg"
+      ]
+    },
+    "featured_authors": [
+      {
+        "name": "Qian Liang"
+      },
+      {
+        "name": "Chenxi Huang"
+      },
+      {
+        "name": "Mingsheng Tian"
+      },
+      {
+        "name": "Ethan Springhorn"
+      },
+      {
+        "name": "Matthew A. Krebs"
+      },
+      {
+        "name": "Bryce Gadway"
+      }
+    ],
+    "summaries": {
+      "en": "By coherently switching between two spin encodings with opposite exchange interactions in dipolar-interacting Rydberg atom arrays, the authors realize time reversal of many-body dynamics and show that reversing the dynamics before measurement gives access to additional signal information in spin correlations, yielding enhanced metrological sensitivity with reduced susceptibility to experimental imperfections.",
+      "zh": "作者通过在具有相反交换相互作用的两种自旋编码之间进行相干切换，在偶极相互作用的里德堡原子阵列中实现了多体动力学的时间反演，并表明在测量前反演动力学可获取自旋关联中额外的信号信息，从而获得对实验不完美具有更低敏感性的增强计量灵敏度。",
+      "ja": "著者らは、逆符号の交換相互作用を持つ2つのスピン符号化をコヒーレントに切り替えることで、双極子相互作用するリュードベリ原子配列において多体ダイナミクスの時間反転を実現し、測定前にダイナミクスを反転させることでスピン相関に符号化された追加の信号情報へアクセスでき、実験的不完全性への感受性を低減しつつ計測感度が向上することを示した。"
+    },
+    "summary_source": "deepseek"
+  },
+  {
+    "id": "2612.17082",
+    "category": "cond-mat",
+    "title": "All-Optical Physical Reservoir Computing Across Nine Decades of Time Enabled by Hybrid Perovskite Opto-Ionics",
+    "abstract": "Metal-halide perovskite photoluminescence intensities depend on excitation history, a consequence of opto-ionic processes that are often regarded as instabilities. Here, we show that this history dependence can support full all-optical reservoir computing across an exceptionally wide temporal range. Using a perovskite microcrystal polymer composite as substrate, carrier trapping, defect screening and ionic migration jointly produce photoluminescence dynamics spanning nine orders of magnitude in time, a far broader range than previously reported for physical reservoirs. We describe the reservoir dynamics with a phenomenological model of parallel linear filters followed by a static nonlinearity, and find high-order interactions beyond first- and second-order expansions. The system offers 3.5 bits of transient memory from 10 Hz to 1 MHz and solves the NARMA2 task with an error below 7x10-2 between 1 - 1000 Hz. Using our model as a digital twin for reservoir evolution, we demonstrate input encoding optimization on benchmark data for spoken-digit recognition, achieving 83% accuracy. Our all-optical inexpensive hardware with exceptional memory bandwidth, together with a full digital model for rapid implementation on any data set, unlocks excited state reservoirs for neuromorphic edge computing.",
+    "url": "https://arxiv.org/abs/2612.17082",
+    "authors": [
+      {
+        "name": "Philipp Kollenz"
+      },
+      {
+        "name": "Lissy Phung"
+      },
+      {
+        "name": "Moritz Lang"
+      },
+      {
+        "name": "Felix Deschler"
+      }
+    ],
+    "subjects": "Materials Science (cond-mat.mtrl-sci)",
+    "author_count": 4,
+    "topics": [
+      "Optical Computing",
+      "Optical Materials"
+    ],
+    "topic_hits": {
+      "Optical Computing": [
+        "optical reservoir computing"
+      ],
+      "Optical Materials": [
+        "luminescence",
+        "photoluminescence"
+      ]
+    },
+    "featured_authors": [
+      {
+        "name": "Philipp Kollenz"
+      },
+      {
+        "name": "Lissy Phung"
+      },
+      {
+        "name": "Moritz Lang"
+      },
+      {
+        "name": "Felix Deschler"
+      }
+    ],
+    "summaries": {
+      "en": "Hybrid perovskite opto-ionics enable all-optical reservoir computing with photoluminescence dynamics spanning nine decades of time, providing 3.",
+      "zh": "混合钙钛矿光离子学实现了全光储备池计算，其光致发光动力学跨越九个数量级的时间范围，在10 Hz至1 MHz间提供3.",
+      "ja": "ハイブリッドペロブスカイトの光イオニクスにより、9桁にわたる時間範囲のフォトルミネッセンスダイナミクスを用いた全光リザバーコンピューティングが実現し、10 Hzから1 MHzで3."
+    },
+    "summary_source": "deepseek"
+  },
+  {
+    "id": "2612.17134",
+    "category": "cond-mat",
+    "title": "Correlated disorder as the microscopic mechanism of subgap absorption in superconductors",
+    "abstract": "Subgap optical absorption is widely observed in disordered superconductors with the conventional s-wave pairing, yet its microscopic origin is still not clear. Here, we show that superconducting inhomogeneity alone is insufficient to produce subgap absorption and identify spatial correlations of disorder as the key ingredient. Microscopic calculations demonstrate that strong uncorrelated disorder, despite producing a broad distribution of the local pairing amplitude, preserves the Mattis-Bardeen absorption threshold. Spatially correlated disorder, by contrast, creates extended regions of suppressed superconductivity that host low-energy quasiparticle states enabling optical transitions below the threshold. A model combining correlated and uncorrelated disorder reproduces the measured terahertz absorption spectrum of NbN films, including its subgap tail, and yields a disorder correlation length consistent with the characteristic domain size observed by transmission electron microscopy (TEM). Our results establish the disorder correlation length as a key microscopic parameter controlling subgap electrodynamics and suggest terahertz spectroscopy as a quantitative probe of mesoscopic disorder characteristics.",
+    "url": "https://arxiv.org/abs/2612.17134",
+    "authors": [
+      {
+        "name": "V. D. Neverov"
+      },
+      {
+        "name": "B. P. Gorshunov. A. V. Krasavin"
+      },
+      {
+        "name": "E. S. Zhukova"
+      },
+      {
+        "name": "A. V. Terentiev"
+      },
+      {
+        "name": "A. Melentev"
+      },
+      {
+        "name": "V. P. Lenkov"
+      },
+      {
+        "name": "M. V. Shibalov"
+      },
+      {
+        "name": "M. A. Tarkhov"
+      },
+      {
+        "name": "V. S. Stolyarov"
+      },
+      {
+        "name": "A. Vagov"
+      }
+    ],
+    "subjects": "Superconductivity (cond-mat.supr-con)",
+    "author_count": 10,
+    "topics": [
+      "Optical Imaging"
+    ],
+    "topic_hits": {
+      "Optical Imaging": [
+        "microscopy"
+      ]
+    },
+    "featured_authors": [
+      {
+        "name": "V. D. Neverov"
+      },
+      {
+        "name": "B. P. Gorshunov. A. V. Krasavin"
+      },
+      {
+        "name": "E. S. Zhukova"
+      },
+      {
+        "name": "M. A. Tarkhov"
+      },
+      {
+        "name": "V. S. Stolyarov"
+      },
+      {
+        "name": "A. Vagov"
+      }
+    ],
+    "summaries": {
+      "en": "Spatially correlated disorder, rather than superconducting inhomogeneity or uncorrelated disorder alone, creates extended regions of suppressed superconductivity hosting low-energy quasiparticle states that enable subgap optical absorption, and a combined correlated–uncorrelated disorder model reproduces the measured terahertz subgap absorption spectrum and correlation length of NbN films.",
+      "zh": "空间关联的无序（而非超导不均匀性或仅无关联无序）会产生扩展的超导抑制区域，这些区域中的低能准粒子态使得带隙以下出现光吸收，并且结合关联与无关联无序的模型重现了NbN薄膜测得的太赫兹亚带隙吸收谱及其关联长度。",
+      "ja": "空間的に相関した無秩序が、超伝導の不均一性や無相関な無秩序だけでは生じない、低エネルギー準粒子状態を伴う超伝導抑制領域を広範囲に形成してサブギャップ光吸収を可能にし、相関・無相関無秩序を組み合わせたモデルがNbN薄膜のテラヘルツサブギャップ吸収スペクトルと相関長を再現する。"
+    },
+    "summary_source": "deepseek"
+  },
+  {
+    "id": "2612.17341",
+    "category": "cond-mat",
+    "title": "Nanocavity-enabled anti-Stokes initialisation of trions in quantum dots",
+    "abstract": "Anti-Stokes photoluminescence (asPL) from colloidal semiconductor quantum dots (QDs), where light appears at higher photon energy than an optical pump, has application in upconversion light harvesting, optical cooling, and sub-bandgap LED pumping. This phenomenon is important for both technological applications and fundamental understanding of QD defect states and photophysics. Plasmonic nanocavities elicit unconventional optical behaviours from QDs, due to their extreme optical field confinement. Here, CdSe/CdS core/shell QDs embedded in plasmonic nanocavities display asPL for pump photons detuned up to 400 meV below the QD exciton. Such large anti-Stokes shifts are rarely observed. A narrow excitation resonance at 360 meV below the exciton, a linear power dependence, and a shorter prompt decay than Stokes PL (sPL) support a surface-state-assisted pathway to emissive trion-like configurations. Bright and dim asPL populations have comparable mean photon delays, indicating that fluctuations primarily modulate access to the emitting state. We propose a cycle in which charge priming enables sub-gap absorption and near-band-edge recombination, while non-equilibrium interfacial processes supply the energy required for repeated emission. Exciton-polariton signatures and correlated enhancement of asPL and ligand Raman scattering further reveal the influence of the local nanocavity environment. These results provide a route to probe individual sub-gap pathways and explore selective optical access to charged QD states for quantum technologies and optoelectronics.",
+    "url": "https://arxiv.org/abs/2612.17341",
+    "authors": [
+      {
+        "name": "Lille Børresen"
+      },
+      {
+        "name": "Zhenyao Jiang"
+      },
+      {
+        "name": "Rowena Davies"
+      },
+      {
+        "name": "Shijie Zhu"
+      },
+      {
+        "name": "Ishaan Lohia"
+      },
+      {
+        "name": "Caterina Ducati"
+      },
+      {
+        "name": "Jeremy J. Baumberg"
+      },
+      {
+        "name": "Rakesh Arul"
+      }
+    ],
+    "subjects": "Mesoscale and Nanoscale Physics (cond-mat.mes-hall) ; Materials Science (cond-mat.mtrl-sci); Optics (physics.optics); Quantum Physics (quant-ph)",
+    "author_count": 8,
+    "topics": [
+      "Optical Materials"
+    ],
+    "topic_hits": {
+      "Optical Materials": [
+        "luminescence",
+        "photoluminescence",
+        "plasmonic",
+        "polariton"
+      ]
+    },
+    "featured_authors": [
+      {
+        "name": "Lille Børresen"
+      },
+      {
+        "name": "Zhenyao Jiang"
+      },
+      {
+        "name": "Rowena Davies"
+      },
+      {
+        "name": "Caterina Ducati"
+      },
+      {
+        "name": "Jeremy J. Baumberg"
+      },
+      {
+        "name": "Rakesh Arul"
+      }
+    ],
+    "summaries": {
+      "en": "Plasmonic nanocavities enable CdSe/CdS quantum dots to exhibit anti-Stokes photoluminescence for pump photons detuned up to 400 meV below the exciton, consistent with a surface-state-assisted pathway to emissive trion-like states modulated by the local nanocavity environment.",
+      "zh": "等离激元纳米腔使CdSe/CdS量子点能够在泵浦光子能量比激子低至400 meV的失谐下产生反斯托克斯光致发光，这支持由表面态辅助、并可受局域纳米腔环境调控的发射性类三激子态路径。",
+      "ja": "プラズモンナノキャビティにより、CdSe/CdS量子ドットは励起子より最大400 meV低い励起光子に対して反ストークス光ルミネセンスを示し、これは局所ナノキャビティ環境に変調される表面状態支援の励起子様トリオン発光経路を支持する。"
+    },
+    "summary_source": "deepseek"
+  },
+  {
+    "id": "2612.15530",
+    "category": "physics",
+    "title": "Titanium-based ceramic dielectric resonators for use in 1.45 GHz room-temperature masers",
+    "abstract": "MASERs (Microwave Amplification by Stimulated Emission of Radiation) enable low-noise microwave amplification and offer potential benefits for a range of radio-frequency and microwave applications. Here, we demonstrate a room-temperature, Earth's-field maser using pentacene-doped para-terphenyl as the gain medium, operating in pulsed mode at 1.45 GHz. We focus on the dielectric resonator used to concentrate the microwave magnetic field around the gain medium. Previous dielectric resonators used for pentacene-doped para-terphenyl (Pc:PTP) masers at this frequency have been costly single crystals of sapphire or strontium titanate. We show that straightforward pressureless sintering can produce ceramic $TiO{2}$, $SrTiO_{3}$ and $CaTiO_{3}$ resonators with high permittivity and low microwave loss. The $TiO_{2}$ and $SrTiO_{3}$ resonators supported masing, whereas $CaTiO_{3}$ did not, consistent with their calculated cooperativities relative to the masing threshold. Ceramic processing substantially reduces fabrication cost while opening up a route to further optimization by allowing compositions that are difficult or impossible to achieve in single-crystal materials.",
+    "url": "https://arxiv.org/abs/2612.15530",
+    "authors": [
+      {
+        "name": "Yongqiang Wen"
+      },
+      {
+        "name": "Margaux Rouaud"
+      },
+      {
+        "name": "Michael Newns"
+      },
+      {
+        "name": "Despina Achilleos"
+      },
+      {
+        "name": "Sergey Siaber"
+      },
+      {
+        "name": "Shilin Xu"
+      },
+      {
+        "name": "Wentao Wang"
+      },
+      {
+        "name": "Max Attwood"
+      },
+      {
+        "name": "Wern Ng"
+      },
+      {
+        "name": "Stephen M. Hanham"
+      },
+      {
+        "name": "Mark Oxborrow"
+      },
+      {
+        "name": "Daan M. Arroo"
+      },
+      {
+        "name": "Neil Alford"
+      }
+    ],
+    "subjects": "Applied Physics (physics.app-ph) ; Materials Science (cond-mat.mtrl-sci)",
+    "author_count": 13,
+    "topics": [
+      "Optical Materials"
+    ],
+    "topic_hits": {
+      "Optical Materials": [
+        "permittivity"
+      ]
+    },
+    "featured_authors": [
+      {
+        "name": "Yongqiang Wen"
+      },
+      {
+        "name": "Margaux Rouaud"
+      },
+      {
+        "name": "Michael Newns"
+      },
+      {
+        "name": "Mark Oxborrow"
+      },
+      {
+        "name": "Daan M. Arroo"
+      },
+      {
+        "name": "Neil Alford"
+      }
+    ],
+    "summaries": {
+      "en": "Pressureless-sintered ceramic TiO2, SrTiO3, and CaTiO3 dielectric resonators offer a low-cost alternative to single crystals for 1.",
+      "zh": "常压烧结制备的陶瓷TiO2、SrTiO3和CaTiO3介电谐振器为1.",
+      "ja": "常圧焼結で作製したセラミックTiO2、SrTiO3、CaTiO3誘電体共振器は、1."
+    },
+    "summary_source": "deepseek"
+  },
+  {
+    "id": "2612.15595",
+    "category": "physics",
+    "title": "Relativistic Equation-of-Motion Coupled-Cluster Theory for Nonadiabatic Coupling Parameters",
+    "abstract": "Analytic evaluation of quasidiabatic coupling constants (QDCCs) and derivative couplings with the exact-two-component equation-of-motion coupled-cluster singles and doubles (X2C-EOM-CCSD) method is reported. The treatments of orbital-relaxation effects in these calculations are discussed in depth. The present implementation has incorporated the contribution of electron-translation factors to maintain the translational invariance of the computed derivative couplings. The orbital-relaxation contributions to the second-quantized operators have been demonstrated to play an essential role in ensuring the orbital invariance of all-electron EOM-CCSD derivative couplings. For frozen-core calculations of derivative couplings, the use of both the canonical orbitals and the least-motion orbitals provides accurate results. In contrast, it is necessary to use least-motion orbitals for calculations of QDCCs. The calculations of QDCCs pertinent to direct laser cooling of polyatomic molecules are reported to demonstrate the importance of relativistic effects and the usefulness of the implementation presented here.",
+    "url": "https://arxiv.org/abs/2612.15595",
+    "authors": [
+      {
+        "name": "Sen Wang"
+      },
+      {
+        "name": "Lan Cheng"
+      }
+    ],
+    "subjects": "Chemical Physics (physics.chem-ph)",
+    "author_count": 2,
+    "topics": [
+      "AMO Physics"
+    ],
+    "topic_hits": {
+      "AMO Physics": [
+        "laser cooling"
+      ]
+    },
+    "featured_authors": [
+      {
+        "name": "Sen Wang"
+      },
+      {
+        "name": "Lan Cheng"
+      }
+    ],
+    "summaries": {
+      "en": "The authors report an exact-two-component equation-of-motion coupled-cluster singles and doubles (X2C-EOM-CCSD) method for analytically evaluating quasidiabatic coupling constants and derivative couplings, including orbital-relaxation, electron-translation-factor, and least-motion-orbital treatments, and demonstrate its importance for relativistic effects in polyatomic molecules relevant to direct laser cooling.",
+      "zh": "作者报道了一种精确二分量运动方程耦合簇单双激发（X2C-EOM-CCSD）方法，用于解析计算准绝热耦合常数和导数耦合，其中深入讨论了轨道弛豫、电子平移因子和最小运动轨道的处理，并展示了该方法在直接激光冷却相关多原子分子中对相对论效应的重要性。",
+      "ja": "著者らは、準断熱結合定数と導関数結合を解析的に評価するための厳密二成分方程式運動方程式結合クラスター一重・二重励起（X2C-EOM-CCSD）法を報告し、軌道緩和、電子並進因子、最小運動軌道の取り扱いを詳しく議論した上で、直接レーザー冷却に関連する多原子分子における相対論効果の重要性を示した。"
+    },
+    "summary_source": "deepseek"
+  },
+  {
+    "id": "2612.15744",
+    "category": "physics",
+    "title": "Tunable Optical Forces in Anisotropic ENZ Pore Metamaterials",
+    "abstract": "Porous epsilon near zero (ENZ) metamaterials can act as light-driven sieves by trapping or repelling nanoparticles and selective molecules at the nanoscale range. Here, we present novel platforms to actively control optical forces acting on dielectric nanoparticles founded on ITO pore-based metamaterials operating in and out of their ENZ regime. In contrast to flat ENZ substrates, where optical levitation is primarily governed by optical field confinement between a nanoparticle and substrate, the porous nanostructures support formation of plasmon-modulated cavity modes as a function of incident beam properties. These modes strongly modify the optical force landscape inside and above the pores and enable tunable transitions between attractive and repulsive force regimes, while illumination wavelength, polarization, and incidence angle tune the location and stability of optical traps. Using Maxwell stress tensor calculations, we analyze the influence of the structural composition and anisotropy of the introduced metamaterial on the electrodynamic behaviour of dielectric nanoparticles. Introducing a tungsten underlayer in the substrate further modifies the balance between field confinement and optical loss, leading to modulation of trap stiffness, stability, and spectral conditions for effective force switching and tuning in the near-IR. These results establish a new design principle for optically controlled metamaterials capable of effectively reshaping the force landscape both inside and above pore structures.",
+    "url": "https://arxiv.org/abs/2612.15744",
+    "authors": [
+      {
+        "name": "Atefeh Habibpourmoghadam"
+      },
+      {
+        "name": "Bharan Jac Benny"
+      },
+      {
+        "name": "Thomas Herzog"
+      },
+      {
+        "name": "Sebastian Polarz"
+      },
+      {
+        "name": "Antonio Calà Lesina"
+      },
+      {
+        "name": "Giuseppe Strangi"
+      }
+    ],
+    "subjects": "Optics (physics.optics)",
+    "author_count": 6,
+    "topics": [
+      "Other Optics"
+    ],
+    "topic_hits": {
+      "Other Optics": [
+        "optical",
+        "optics"
+      ]
+    },
+    "featured_authors": [
+      {
+        "name": "Atefeh Habibpourmoghadam"
+      },
+      {
+        "name": "Bharan Jac Benny"
+      },
+      {
+        "name": "Thomas Herzog"
+      },
+      {
+        "name": "Sebastian Polarz"
+      },
+      {
+        "name": "Antonio Calà Lesina"
+      },
+      {
+        "name": "Giuseppe Strangi"
+      }
+    ],
+    "summaries": {
+      "en": "This paper demonstrates that ITO pore-based epsilon-near-zero metamaterials with anisotropic plasmon-modulated cavity modes enable tunable switching between attractive and repulsive optical forces on dielectric nanoparticles, with trap location and stability controlled by illumination wavelength, polarization, incidence angle, and a tungsten underlayer that modulates field confinement and loss in the near-IR.",
+      "zh": "本文表明，基于ITO多孔的近零介电常数超材料借助各向异性的等离激元调制腔模，可对介质纳米颗粒实现吸引与排斥光力之间的可调切换，且陷阱位置与稳定性由照明波长、偏振、入射角以及调控近红外场约束与损耗的钨底层共同控制。",
+      "ja": "本論文は、ITO多孔質イプシロン近零メタマテリアルが異方的なプラズモン変調キャビティモードを通じて誘電体ナノ粒子に働く引力と斥力の光力間の可変的な切り替えを可能にし、トラップの位置と安定性が照明波長・偏光・入射角、および近赤外域での場の閉じ込めと損失を変調するタングステン下層によって制御されることを示した。"
+    },
+    "summary_source": "deepseek"
+  },
+  {
+    "id": "2612.15813",
+    "category": "physics",
+    "title": "Broadband Absorption at Telecom Wavelengths in Planar InGaAs by Monolithically Integrated Nonabsorbing InP Metasurface",
+    "abstract": "For high-speed and low-noise operation at the 1.55 $\\mu$m telecommunication band, optoelectronic devices must achieve high quantum efficiency (QE) with a thin absorber layer. While a thinner absorber can lower volumetric noise and carrier transit time, it leads to poorer optical responsivity and detection efficiency. Here we experimentally demonstrate a monolithic III-V metasurface architecture in which optical field control is separated from the absorbing semiconductor region: a nonabsorbing InP nanopillar array enhances absorption in an underlying planar, unpatterned InGaAs layer. The InP nanopillars suppress reflection and couple normally incident light into leaky or quasi-guided modes of the InP\\slash InGaAs stack, increasing the effective interaction length in the underlying planar InGaAs absorber without patterning it. While a planar 1 $\\mu$m thick InGaAs layer is expected to absorb only $\\sim 40\\%$ of incident light of 1.55 $\\mu$m wavelength, our fabricated metasurface-coupled structure exhibits absorption of approximately $87\\%$ at 1.55 $\\mu$m and an average absorption of $90 \\pm 5\\%$ over 1.25-1.65 $\\mu$m. This metasurface can be further optimized to maintain near-perfect absorption while reducing the InGaAs absorber thickness to approximately 100~nm. This approach provides a potential route toward thin-absorber infrared photodetectors with enhanced optical absorption.",
+    "url": "https://arxiv.org/abs/2612.15813",
+    "authors": [
+      {
+        "name": "Sagar Chowdhury"
+      },
+      {
+        "name": "Zhi Gang Yu"
+      },
+      {
+        "name": "Logan M. Nichols"
+      },
+      {
+        "name": "Ramachandra Bangari"
+      },
+      {
+        "name": "Minou Emmad"
+      },
+      {
+        "name": "Srini Krishnamurthy"
+      },
+      {
+        "name": "John P. Prineas"
+      }
+    ],
+    "subjects": "Optics (physics.optics) ; Applied Physics (physics.app-ph)",
+    "author_count": 7,
+    "topics": [
+      "Optical Materials"
+    ],
+    "topic_hits": {
+      "Optical Materials": [
+        "metasurface"
+      ]
+    },
+    "featured_authors": [
+      {
+        "name": "Sagar Chowdhury"
+      },
+      {
+        "name": "Zhi Gang Yu"
+      },
+      {
+        "name": "Logan M. Nichols"
+      },
+      {
+        "name": "Minou Emmad"
+      },
+      {
+        "name": "Srini Krishnamurthy"
+      },
+      {
+        "name": "John P. Prineas"
+      }
+    ],
+    "summaries": {
+      "en": "A monolithically integrated nonabsorbing InP metasurface enhances broadband absorption in an underlying planar InGaAs layer, achieving approximately 87% absorption at 1.",
+      "zh": "一种单片集成的非吸收性InP超表面增强了下方平面InGaAs层的光吸收，在1.",
+      "ja": "モノリシック集積した非吸収InPメタサーフェスが下部の平面InGaAs層の光吸収を増強し、1."
+    },
+    "summary_source": "deepseek"
+  },
+  {
+    "id": "2612.15878",
+    "category": "physics",
+    "title": "A periodic table of waves trapped in open structures",
+    "abstract": "Waves usually escape from a structure open to its surroundings, yet some stay trapped although waves of the same frequency could carry their energy away. Such bound states in the continuum, predicted for electrons in 1929, have been found for water waves, sound, and light. They give the sharpest resonances an open structure can have and serve in lasers and biosensors. No rule says which kinds exist or how much tuning each needs. Here we show that three whole numbers, set by the symmetry of a structure and by the escape routes open at its frequency, fix how many conditions a trapped wave has to meet. This count sorts the trapped states of any wave into a periodic table, with rows for the kind of symmetry and columns for the number of parameters to tune. Experiments have reached only two of its ten simplest places, and calculations five more. The table predicts a structure for each of the eight places without an experimental example, three of them empty until now. Calculations find all eight where the table places them, full-wave simulations for seven and a model of a resonator modulated in time for the eighth, and a second, independent calculation checks each. They include the first trapped states of light made of Kramers pairs, waves that time reversal and a spatial symmetry lock into pairs, and a microwave cavity that keeps such a pair dark although its walls absorb. The table gives a designer the symmetry and the tuning that a chosen kind of trapped wave needs.",
+    "url": "https://arxiv.org/abs/2612.15878",
+    "authors": [
+      {
+        "name": "Alex Krasnok"
+      }
+    ],
+    "subjects": "Optics (physics.optics) ; Classical Physics (physics.class-ph)",
+    "author_count": 1,
+    "topics": [
+      "Other Optics"
+    ],
+    "topic_hits": {
+      "Other Optics": [
+        "laser",
+        "lasers",
+        "optics"
+      ]
+    },
+    "featured_authors": [
+      {
+        "name": "Alex Krasnok"
+      }
+    ],
+    "summaries": {
+      "en": "Three whole numbers set by a structure's symmetry and by the escape routes open at its frequency determine how many conditions a trapped wave must meet, sorting bound states in the continuum into a periodic table whose previously empty entries are now filled by calculations.",
+      "zh": "由结构对称性和其频率下开放的逃逸通道所决定的三个整数，确定了被囚禁波必须满足的条件数量，从而将连续域中的束缚态整理成一张周期表，并用计算填补了此前空缺的条目。",
+      "ja": "構造の対称性とその周波数で開いた逃げ道によって決まる3つの整数が、閉じ込められた波が満たすべき条件の数を定め、連続体中の束縛状態を周期表として整理し、これまで空だった項目を計算によって埋めた。"
+    },
+    "summary_source": "deepseek"
+  },
+  {
+    "id": "2612.15919",
+    "category": "physics",
+    "title": "Subradiant Nanocavity Exciton-Polaritons",
+    "abstract": "In cavity quantum electrodynamics, optical cavities concentrate light to enhance emitter--cavity coupling in the near field, while far-field radiation from the emitters often remains unchecked, limiting the lifetime of the coupled light--matter system. Here we show that a photonic crystal nanocavity can simultaneously enhance exciton--photon coupling and suppress exciton far-field radiation in monolayer MoSe$_2$. The nanocavity field alternates in sign on subwavelength scales and imprints this spatial profile onto a collective exciton mode. In analogy with the Dicke model, this mode couples superradiantly to cavity photons to form exciton-polaritons, while radiation from its oppositely phased regions interferes destructively in the far field. These subradiant exciton-polaritons exhibit a linewidth of \\qty{0.25}{\\milli\\electronvolt}, an order of magnitude narrower than those of state-of-the-art two-dimensional exciton-polaritons. Together, suppressed radiative decay and subwavelength confinement enable all-optical switching of the cavity transmission at a threshold of only $\\sim$\\qty{100}{\\atto\\joule} per pulse, well below previously reported femtojoule- to picojoule-scale thresholds. Our results demonstrate how nanophotonic cavities can unite enhanced near-field coupling with suppressed far-field radiation in two-dimensional exciton-polaritons, opening opportunities for ultralow-energy all-optical information processing and quantum nonlinear optics.",
+    "url": "https://arxiv.org/abs/2612.15919",
+    "authors": [
+      {
+        "name": "Zhi Wang"
+      },
+      {
+        "name": "Yiming Pang"
+      },
+      {
+        "name": "Xiang Lu"
+      },
+      {
+        "name": "Jiaxun Song"
+      },
+      {
+        "name": "Zhengyi Yang"
+      },
+      {
+        "name": "Lillian Thiel"
+      },
+      {
+        "name": "Xuefneg Li"
+      },
+      {
+        "name": "Kenji Watanabe"
+      },
+      {
+        "name": "Takashi Taniguchi"
+      },
+      {
+        "name": "Bumho Kim"
+      },
+      {
+        "name": "Galan Moody"
+      },
+      {
+        "name": "Bo Zhen"
+      },
+      {
+        "name": "Li He"
+      }
+    ],
+    "subjects": "Optics (physics.optics) ; Mesoscale and Nanoscale Physics (cond-mat.mes-hall)",
+    "author_count": 13,
+    "topics": [
+      "Nonlinear Optics",
+      "Optical Materials"
+    ],
+    "topic_hits": {
+      "Nonlinear Optics": [
+        "nonlinear optics"
+      ],
+      "Optical Materials": [
+        "photonic crystal",
+        "polariton",
+        "polaritons"
+      ]
+    },
+    "featured_authors": [
+      {
+        "name": "Zhi Wang"
+      },
+      {
+        "name": "Yiming Pang"
+      },
+      {
+        "name": "Xiang Lu"
+      },
+      {
+        "name": "Galan Moody"
+      },
+      {
+        "name": "Bo Zhen"
+      },
+      {
+        "name": "Li He"
+      }
+    ],
+    "summaries": {
+      "en": "A photonic crystal nanocavity imprints its subwavelength sign-alternating field profile onto a collective exciton mode in monolayer MoSe2, producing subradiant exciton-polaritons with a linewidth of 0.",
+      "zh": "光子晶体纳米腔将其亚波长尺度上符号交替的场分布印刻到单层MoSe2的集体激子模式上，形成线宽为0.",
+      "ja": "フォトニック結晶ナノキャビティが単層MoSe2の集団励起子モードにサブ波長スケールで符号が反転する場の分布を刻印することで、0."
+    },
+    "summary_source": "deepseek"
+  },
+  {
+    "id": "2612.15927",
+    "category": "physics",
+    "title": "Spectral flow and stability of interface modes in honeycomb photonic crystals",
+    "abstract": "We study interface modes between two honeycomb photonic crystals obtained from a common periodic medium with Dirac points, through a spatial-symmetry-breaking perturbation on one side and a time-reversal-symmetry-breaking perturbation on the other. Using a boundary-integral equation formulation, we explicitly compute the spectral flow of the associated family of interface Bloch operators across the common band gap. We show that the spectral flow is $+1$ or $-1$, with its sign determined by the time-reversal-symmetry-breaking perturbation. By the homotopy invariance of spectral flow, we establish the robustness of interface modes under Hermitian and uniformly elliptic perturbations of the medium supported in a strip around the interface. More generally, the spectral flow remains invariant under continuous deformations that preserve a common bulk spectral gap containing the reference energy. We also compute the spectral flow for other interface configurations formed by the two perturbed media.",
+    "url": "https://arxiv.org/abs/2612.15927",
+    "authors": [
+      {
+        "name": "Wei Li"
+      },
+      {
+        "name": "Junshan Lin"
+      },
+      {
+        "name": "Hai Zhang"
+      }
+    ],
+    "subjects": "Optics (physics.optics) ; Analysis of PDEs (math.AP); Spectral Theory (math.SP)",
+    "author_count": 3,
+    "topics": [
+      "Optical Materials"
+    ],
+    "topic_hits": {
+      "Optical Materials": [
+        "photonic crystal",
+        "photonic crystals"
+      ]
+    },
+    "featured_authors": [
+      {
+        "name": "Wei Li"
+      },
+      {
+        "name": "Junshan Lin"
+      },
+      {
+        "name": "Hai Zhang"
+      }
+    ],
+    "summaries": {
+      "en": "Using a boundary-integral equation formulation, the authors compute the spectral flow of interface Bloch operators for honeycomb photonic crystals with spatial- and time-reversal-symmetry-breaking perturbations and show it is ±1, with sign set by the time-reversal-symmetry-breaking perturbation, establishing robustness of interface modes under Hermitian, uniformly elliptic, and gap-preserving perturbations.",
+      "zh": "作者采用边界积分方程方法计算了具有空间对称破缺和时间反演对称破缺扰动的蜂窝光子晶体界面布洛赫算子的谱流，证明其值为±1且符号由时间反演对称破缺扰动决定，并据此确立了界面模式在厄米、一致椭圆及保持共同体能隙的微扰下的鲁棒性。",
+      "ja": "境界積分方程式を用いて、空間対称性破れと時間反転対称性破れを持つハニカムフォトニック結晶の界面ブロッホ作用素のスペクトル流を計算し、それが±1でその符号は時間反転対称性破れにより決まることを示し、エルミートで一様楕円型かつ共通バルクギャップを保つ摂動に対する界面モードの頑健性を確立した。"
+    },
+    "summary_source": "deepseek"
+  },
+  {
+    "id": "2612.16222",
+    "category": "physics",
+    "title": "Weighing an Atom's Rest Energy with Its Own Clock",
+    "abstract": "Can an atom's own clock determine the frequency $mc^2/h$ that de Broglie associated with its rest mass? We propose two measurements across one counted interval of a vertical optical lattice. The summed ground-state Bloch spacings give the potential energy difference in frequency units; the clock-transition shift gives the fractional redshift. Their ratio, referred to the lower-site clock, is the trapped atom's ground-state rest energy over $h$ for universal coupling and locally identical traps. Separate ensembles suffice. Published strontium data project about $20\\%$ for a first joint measurement.",
+    "url": "https://arxiv.org/abs/2612.16222",
+    "authors": [
+      {
+        "name": "G. Baris Bagci"
+      },
+      {
+        "name": "Adil Patel"
+      },
+      {
+        "name": "Thomas Oikonomou"
+      }
+    ],
+    "subjects": "Atomic Physics (physics.atom-ph) ; General Relativity and Quantum Cosmology (gr-qc); Quantum Physics (quant-ph)",
+    "author_count": 3,
+    "topics": [
+      "AMO Physics"
+    ],
+    "topic_hits": {
+      "AMO Physics": [
+        "optical lattice"
+      ]
+    },
+    "featured_authors": [
+      {
+        "name": "G. Baris Bagci"
+      },
+      {
+        "name": "Adil Patel"
+      },
+      {
+        "name": "Thomas Oikonomou"
+      }
+    ],
+    "summaries": {
+      "en": "The paper proposes measuring an atom's rest-energy frequency mc^2/h by combining the summed ground-state Bloch spacings of a vertical optical lattice, which give the potential energy difference in frequency units, with the clock-transition redshift across one counted interval, whose ratio yields the trapped atom's ground-state rest energy over h for universal coupling and locally identical traps.",
+      "zh": "该论文提出在一段计数的垂直光学晶格区间内进行两种测量，将基态布洛赫间距之和给出的以频率为单位的势能差与钟跃迁红移相结合，其比值在普适耦合和局域相同势阱条件下给出被囚禁原子基态静能除以h的值。",
+      "ja": "本論文は、垂直光格子の1つの計数区間にわたる2つの測定を提案し、基底状態のブロッホ間隔の総和から得られる周波数単位のポテンシャルエネルギー差とクロック遷移の赤方偏移の比が、普遍的結合と局所的に同一のトラップの下で捕獲原子の基底状態の静止エネルギーをhで割った値を与えることを示す。"
+    },
+    "summary_source": "deepseek"
+  },
+  {
+    "id": "2612.16231",
+    "category": "physics",
+    "title": "Physics-Informed Electron-Probe Metrology for Quantitative Performance Assessment in Scanning Electron Microscopy",
+    "abstract": "Scanning electron microscope (SEM) performance is commonly assessed through image sharpness, resolution, or a characteristic probe diameter, yet these scalar measures do not specify how incident electron current is distributed across the specimen. Here, we develop a physics-informed framework for reconstructing two-dimensional electron-probe intensity from conventional backscattered-electron images. Monte Carlo electron-transport simulations supply specimen-specific reference responses, enabling constrained inverse reconstruction without prescribing a Gaussian probe. Experimental estimates are compared with alternative deconvolution methods and first-order electron-optical predictions. Five reconstructed probes exhibit distinct current localization, elongation, and peripheral structure, quantified through fractional-current containment, grouped Zernike intensity moments, and core-to-total centroid displacements of 0.12-4.69 nm. The grouped moments characterize spatial morphology, while a signed directional indicator distinguishes asymmetric probes related by a 180 degrees rotation. Comparisons of reconstructed, rotated, and Gaussian probe models in a three-nanoparticle region reveal different predictions of signal overlap and peripheral contrast. Two-dimensional isointensity contours and spatial residuals show where these image morphologies differ. The framework provides microscopists with quantitative, interpretable information about probe-current delivery that complements conventional width-based SEM performance assessment.",
+    "url": "https://arxiv.org/abs/2612.16231",
+    "authors": [
+      {
+        "name": "Kevin Mogere Nyaburi"
+      },
+      {
+        "name": "Surya Kamal"
+      },
+      {
+        "name": "Harshkumar Prajapati"
+      },
+      {
+        "name": "Richard K. Hailstone"
+      }
+    ],
+    "subjects": "Instrumentation and Detectors (physics.ins-det) ; Applied Physics (physics.app-ph)",
+    "author_count": 4,
+    "topics": [
+      "Optical Imaging"
+    ],
+    "topic_hits": {
+      "Optical Imaging": [
+        "microscopy"
+      ]
+    },
+    "featured_authors": [
+      {
+        "name": "Kevin Mogere Nyaburi"
+      },
+      {
+        "name": "Surya Kamal"
+      },
+      {
+        "name": "Harshkumar Prajapati"
+      },
+      {
+        "name": "Richard K. Hailstone"
+      }
+    ],
+    "summaries": {
+      "en": "A physics-informed framework reconstructs two-dimensional electron-probe current distributions from conventional backscattered-electron SEM images using Monte Carlo-derived specimen references for constrained inverse reconstruction, quantifying probe morphology via fractional-current containment, grouped Zernike intensity moments, and centroid displacements of 0.",
+      "zh": "一个物理信息框架利用蒙特卡洛方法获得的样品参考响应，从常规背散射电子SEM图像中约束反演重建二维电子探针电流分布，并通过分数电流包含量、分组Zernike强度矩以及0.",
+      "ja": "物理情報に基づく枠組みにより、モンテカルロ法で得た試料固有の参照応答を用いて従来の反射電子SEM像から二次元電子プローブ電流分布を制約付き逆再構成し、フラクショナル電流包含率、グループ化Zernike強度モーメント、0."
+    },
+    "summary_source": "deepseek"
+  },
+  {
+    "id": "2612.16366",
+    "category": "physics",
+    "title": "From Maxwell Equations to Oscillator Algebra: Vector Modes of Parabolic Graded-Index Fibers",
+    "abstract": "We develop an operator formulation of vector modes in parabolic graded-index optical fibers, starting from the Maxwell equations in the weak-guidance regime. For a quadratic refractive-index profile, the transverse Maxwell equation is reduced to a two-dimensional oscillator representation with additional vector corrections arising from the polarization structure of the electromagnetic field. Using complex coordinates and oscillator ladder operators, the transverse operator is expressed in an algebraic form. Projection onto the lowest oscillator manifolds allows the vector problem to be analyzed in a finite-dimensional space with an invariant block structure determined by excitation-parity conservation. This structure provides an analytical description of vector-induced mode coupling, polarization-dependent spectral splittings, and hybrid polarization-orbital modes. The formulation establishes a direct connection between Maxwell waveguide theory and oscillator algebra for analyzing vector effects in parabolic graded-index fibers.",
+    "url": "https://arxiv.org/abs/2612.16366",
+    "authors": [
+      {
+        "name": "S.I. Pavlik"
+      }
+    ],
+    "subjects": "Optics (physics.optics)",
+    "author_count": 1,
+    "topics": [
+      "Integrated Optics"
+    ],
+    "topic_hits": {
+      "Integrated Optics": [
+        "waveguide"
+      ]
+    },
+    "featured_authors": [
+      {
+        "name": "S.I. Pavlik"
+      }
+    ],
+    "summaries": {
+      "en": "The paper derives an oscillator-algebra representation of vector modes in parabolic graded-index fibers from the weak-guidance Maxwell equations, enabling analytical treatment of vector-induced mode coupling, polarization-dependent splittings, and hybrid polarization-orbital modes within a finite-dimensional invariant block structure.",
+      "zh": "本文从弱导近似下的麦克斯韦方程组出发，推导出抛物线型渐变折射率光纤中矢量模式的振子代数表示，从而能够在由激发宇称守恒决定的有限维不变块结构内解析分析矢量诱导的模式耦合、偏振相关谱分裂以及偏振-轨道混合模式。",
+      "ja": "本論文は、弱導波近似のマクスウェル方程式から放物型グレーデッドインデックスファイバーにおけるベクトルモードの振動子代数表現を導出し、励起パリティ保存に基づく有限次元の不変ブロック構造の中でベクトル誘起モード結合、偏光依存スペクトル分裂、偏光-軌道ハイブリッドモードを解析的に記述することを可能にする。"
+    },
+    "summary_source": "deepseek"
+  },
+  {
+    "id": "2612.16468",
+    "category": "physics",
+    "title": "The diffraction of laser pulses is inherently mediated by space-time vortices",
+    "abstract": "Spatiotemporal optical vortices (STOVs) are phase singularities that live in the space-time plane of a light pulse. Until now, they have been produced by imposed space-time couplings, such as tilt, chirp or nonlinear effects. Here we show that the chromatic nature of diffraction induces STOVs in ultrashort pulses with no imposed spatiotemporal coupling. Using an analytical approximation of the focal field, we identify the singularities and their charges from the spatial structure of the pupil. We then show that the topology can be tailored to produce high-order topological charges, and space-time links and knots.",
+    "url": "https://arxiv.org/abs/2612.16468",
+    "authors": [
+      {
+        "name": "Marcos G. Barriopedro"
+      },
+      {
+        "name": "Spencer W. Jolly"
+      }
+    ],
+    "subjects": "Optics (physics.optics)",
+    "author_count": 2,
+    "topics": [
+      "Other Optics"
+    ],
+    "topic_hits": {
+      "Other Optics": [
+        "laser",
+        "optical",
+        "optics"
+      ]
+    },
+    "featured_authors": [
+      {
+        "name": "Marcos G. Barriopedro"
+      },
+      {
+        "name": "Spencer W. Jolly"
+      }
+    ],
+    "summaries": {
+      "en": "The chromatic nature of diffraction intrinsically induces spatiotemporal optical vortices in ultrashort laser pulses without any imposed spatiotemporal coupling, and their topological charges can be identified from the pupil's spatial structure and tailored to produce high-order charges and space-time links and knots.",
+      "zh": "衍射的色散特性会在无任何外加时空耦合的超短激光脉冲中自发产生时空光涡旋，其拓扑电荷可由光瞳的空间结构识别，并可通过调控产生高阶拓扑电荷以及时空链接与结。",
+      "ja": "回折の色分散性は、外部から時空間結合を課すことなく超短レーザーパルス中に時空間光渦を本質的に誘起し、そのトポロジカル電荷は瞳の空間構造から特定でき、高次トポロジカル電荷や時空間リンク・結び目を生成するよう調整できる。"
+    },
+    "summary_source": "deepseek"
+  },
+  {
+    "id": "2612.16483",
+    "category": "physics",
+    "title": "Bias-Tunable Single-Photodiode Computational Spectrometer",
+    "abstract": "Computational spectrometers replace dispersive optics with detectors whose spectral responses are typically fixed at fabrication. Here we demonstrate that a single commercial germanium photodiode acts as an electrically reconfigurable spectral encoder when interrogated through its bias. Under continuous, unmodulated illumination, radio-frequency modulation of the reverse bias converts the wavelength-dependent photoresponse into a radio-frequency phase, an effect known as bias-modulated optoelectronic chromatic dispersion (OED). We find that the photocurrent sets the junction voltage and thereby places a window of maximum OED sensitivity. The DC bias shifts this window by 37 nm across the germanium absorption edge, as reproduced from the DC photoresponse with one fitted constant per frequency, whereas the modulation frequency raises its height sevenfold up to 5 MHz, saturating at 6.5-7.1 deg/nm. Using these bias-frequency responses as a response matrix, Gaussian-process regression estimates single laser lines with a root-mean-square error of 0.102 nm against an optical spectrum analyser, and a deep ensemble identifies both centres of two lines separated by at least 2.5 nm in 99% of held-out measurements. Requiring neither optical modulation nor custom detector fabrication, the approach offers a route to compact, software-reconfigurable wavelength monitoring for optical communications and sensing.",
+    "url": "https://arxiv.org/abs/2612.16483",
+    "authors": [
+      {
+        "name": "Endalamaw Ewnu Kassa"
+      },
+      {
+        "name": "Ziv Glasser"
+      },
+      {
+        "name": "Uttama K. Saint"
+      },
+      {
+        "name": "Roi Yozevitch"
+      },
+      {
+        "name": "Shmuel Sternklar"
+      }
+    ],
+    "subjects": "Optics (physics.optics)",
+    "author_count": 5,
+    "topics": [
+      "Other Optics"
+    ],
+    "topic_hits": {
+      "Other Optics": [
+        "laser",
+        "optical",
+        "optics"
+      ]
+    },
+    "featured_authors": [
+      {
+        "name": "Endalamaw Ewnu Kassa"
+      },
+      {
+        "name": "Ziv Glasser"
+      },
+      {
+        "name": "Uttama K. Saint"
+      },
+      {
+        "name": "Roi Yozevitch"
+      },
+      {
+        "name": "Shmuel Sternklar"
+      }
+    ],
+    "summaries": {
+      "en": "A single commercial germanium photodiode can serve as a bias-tunable, software-reconfigurable computational spectrometer via bias-modulated optoelectronic chromatic dispersion, achieving 0.",
+      "zh": "通过偏置调制的光电色散效应，单个商用锗光电二极管可作为偏置可调、软件可重构的计算光谱仪，单谱线估计的均方根误差为0.",
+      "ja": "バイアス変調光電子色分散を利用することで、単一の市販ゲルマニウムフォトダイオードがバイアス調整可能でソフトウェア再構成可能な計算分光器として機能し、単一スペクトル線推定で二乗平均平方根誤差0."
+    },
+    "summary_source": "deepseek"
+  },
+  {
+    "id": "2612.16567",
+    "category": "physics",
+    "title": "Relativistic coupled-cluster study of $^{229}\\mathrm{Th}^{3+}$ for precision optical clock, alpha variation, and electron-bridge coupling to nuclear transition",
+    "abstract": "We present a relativistic coupled-cluster study of $^{229}\\mathrm{Th}^{3+}$ as a platform for optical and nuclear clock spectroscopy. By combining calculated atomic properties with precise experimental measurements, we determine the nuclear magnetic dipole and electric quadrupole moments and changes in the mean-square nuclear charge radius. For the $5f_{5/2}\\rightarrow5f_{7/2}$ electronic clock transition, we evaluate the dominant systematic effects and find small differential second-order Zeeman and blackbody-radiation shifts. Among the transitions studied, $5f_{5/2}\\rightarrow6d_{3/2}$ exhibits the largest sensitivity to variation of the fine-structure constant, with $K_{\\alpha}=-8.5$. The coexistence of a low-energy nuclear transition in the same ion further enables frequency-ratio comparisons between electronic and nuclear clocks, providing a sensitive probe of possible variation of the fine-structure constant. We further investigate electron-bridge coupling between electronic states and the low-energy nuclear transition. The calculated bridge rates depend strongly on both the intermediate electronic state and the nuclear transition energy. Accounting for this energy dependence, we identify the $7p_{1/2}\\rightarrow7s_{1/2}$ and $7s_{1/2}\\rightarrow7p_{1/2}$ transitions as favorable M1 and E2 electron-bridge pathways, respectively. Together, these results connect optical-clock spectroscopy, tests of fundamental-constant variation, and electron-bridge access to the nuclear transition within a common ionic system.",
+    "url": "https://arxiv.org/abs/2612.16567",
+    "authors": [
+      {
+        "name": "Palki Gakkhar"
+      },
+      {
+        "name": "D. Angom"
+      },
+      {
+        "name": "B. K. Mani"
+      }
+    ],
+    "subjects": "Atomic Physics (physics.atom-ph)",
+    "author_count": 3,
+    "topics": [
+      "AMO Physics"
+    ],
+    "topic_hits": {
+      "AMO Physics": [
+        "optical clock"
+      ]
+    },
+    "featured_authors": [
+      {
+        "name": "Palki Gakkhar"
+      },
+      {
+        "name": "D. Angom"
+      },
+      {
+        "name": "B. K. Mani"
+      }
+    ],
+    "summaries": {
+      "en": "Relativistic coupled-cluster calculations for 229Th3+ determine nuclear moments and mean-square charge-radius changes, identify the 5f5/2→6d3/2 transition as most sensitive to fine-structure-constant variation with Kα=-8.",
+      "zh": "对229Th3+的相对论耦合簇计算确定了核磁偶极矩、电四极矩与均方电荷半径变化，发现5f5/2→6d3/2跃迁对精细结构常数变化最敏感（Kα=-8.",
+      "ja": "229Th3+の相対論的結合クラスター計算により核磁気双極子モーメント・電気四重極モーメントと二乗平均電荷半径の変化を決定し、5f5/2→6d3/2遷移が微細構造定数変化に最も敏感（Kα=-8."
+    },
+    "summary_source": "deepseek"
+  },
+  {
+    "id": "2612.16615",
+    "category": "physics",
+    "title": "Low-noise erbium-doped NALM fiber laser with dispersion wedges for precision applications",
+    "abstract": "In this work, we propose and experimentally investigate a low-noise figure-9 erbium-doped fiber laser mode-locked via a nonlinear amplifying loop mirror (NALM). We studied the effect of the net cavity dispersion (NCD) on the laser output characteristics. Cavity configurations with NCD values near zero, 0.18 ps^2, and 1.9 ps^2 were realized. At near-zero NCD, a record intermode beat-note signal-to-noise ratio (SNR) of approximately 90 dB was achieved at a 10 kHz resolution bandwidth (RBW), indicating an extremely low level of intrinsic laser noise. To the best of our knowledge, this is the first study of an erbium-doped NALM fiber laser operating at a pulse repetition rate exceeding 50 MHz with a normal NCD greater than 0.18 ps^2, as well as the first demonstration of such a laser with a record-high normal NCD of 1.9 ps^2. In all cases, stable self-starting mode-locking was observed upon increasing the pump laser diode power. Furthermore, intracavity dispersion wedges (DW) were applied for the first time to control the NCD in such lasers, compressing the pulse duration from 200 fs to 110 fs and broadening the optical spectrum from 25 nm to 40 nm while maintaining the pulse repetition rate and average output power. Thus, the laser parameters can be flexibly tailored to specific applications without compromising self-starting mode-locking or output quality. Owing to these capabilities, the developed laser can advance precision optical metrology, microwave photonics, high-resolution spectroscopy, optical remote sensing, and precision navigation and communication systems.",
+    "url": "https://arxiv.org/abs/2612.16615",
+    "authors": [
+      {
+        "name": "N. A. Koliada"
+      },
+      {
+        "name": "A. A. Filonov"
+      },
+      {
+        "name": "V. S. Pivtsov"
+      },
+      {
+        "name": "S. V. Chepurov"
+      }
+    ],
+    "subjects": "Optics (physics.optics)",
+    "author_count": 4,
+    "topics": [
+      "Other Optics"
+    ],
+    "topic_hits": {
+      "Other Optics": [
+        "laser",
+        "lasers",
+        "optical",
+        "optics"
+      ]
+    },
+    "featured_authors": [
+      {
+        "name": "N. A. Koliada"
+      },
+      {
+        "name": "A. A. Filonov"
+      },
+      {
+        "name": "V. S. Pivtsov"
+      },
+      {
+        "name": "S. V. Chepurov"
+      }
+    ],
+    "summaries": {
+      "en": "This study demonstrates a low-noise figure-9 erbium-doped NALM fiber laser in which intracavity dispersion wedges enabled control of net cavity dispersion, achieving a record ~90 dB intermode beat-note SNR at near-zero dispersion and compressing pulses from 200 fs to 110 fs while broadening the spectrum from 25 nm to 40 nm.",
+      "zh": "本研究展示了一种低噪声figure-9掺铒NALM光纤激光器，通过腔内色散楔块控制净腔色散，在近零色散下实现了约90 dB的创纪录模间拍频信噪比，并将脉冲宽度从200 fs压缩至110 fs、光谱从25 nm展宽至40 nm。",
+      "ja": "本研究は、共振器内分散ウェッジにより正味共振器分散を制御した低雑音figure-9エルビウム添加NALMファイバレーザーを示し、ゼロ近傍分散で約90 dBという記録的な縦モード間ビート信号対雑音比を達成するとともに、パルス幅を200 fsから110 fsへ圧縮しスペクトルを25 nmから40 nmへ広げた。"
+    },
+    "summary_source": "deepseek"
+  },
+  {
+    "id": "2612.16621",
+    "category": "physics",
+    "title": "A continuous atomic-beam optical lattice clock with no dead time",
+    "abstract": "Optical lattice clocks offer unprecedented precision, yet conventional cyclic architectures suffer from Dick noise and strict reliance on ultrastable optical cavities. Here we report an $^{88}$Sr continuous atomic-beam lattice (CABLE) clock with no dead time. By steadily extracting atoms from a 3D magneto-optical trap reservoir into a moving optical lattice and implementing spatial Ramsey spectroscopy, the system eliminates interrogation dead time and achieves intrinsic immunity to Dick noise. Controlled frequency-noise injection further demonstrates robust closed-loop tracking under large laser perturbations with low residual servo noise. Frequency noise analysis indicates the potential to achieve a fractional frequency instability at the $10^{-19}$ level beyond 1000 s. A remote frequency comparison with an independent strontium optical lattice clock across a 750 km optical fiber link establishes an upper bound on the fractional frequency instability below $2\\times10^{-18}$ at averaging times exceeding 20,000 s. The CABLE architecture provides a practical platform for pursuing extreme frequency stability and developing transportable and spaceborne optical clocks.",
+    "url": "https://arxiv.org/abs/2612.16621",
+    "authors": [
+      {
+        "name": "Yang Zhang"
+      },
+      {
+        "name": "Qucheng Miao"
+      },
+      {
+        "name": "Chonghang Chen"
+      },
+      {
+        "name": "Yu-Chen Zhang"
+      },
+      {
+        "name": "Xiang Zhang"
+      },
+      {
+        "name": "Lei Hou"
+      },
+      {
+        "name": "Fa-Xi Chen"
+      },
+      {
+        "name": "Wen-Xuan Song"
+      },
+      {
+        "name": "Jian-Yu Guan"
+      },
+      {
+        "name": "Pei-Ru Dong"
+      },
+      {
+        "name": "De-Quan Kong"
+      },
+      {
+        "name": "Jia-Hao Zhang"
+      },
+      {
+        "name": "Long-Fei Liao"
+      },
+      {
+        "name": "Yu-Lin Zhu"
+      },
+      {
+        "name": "Xing-Yang Cui"
+      },
+      {
+        "name": "Ping Xu"
+      },
+      {
+        "name": "Peng Liu"
+      },
+      {
+        "name": "Jie Li"
+      },
+      {
+        "name": "Xiao Jiang"
+      },
+      {
+        "name": "Hua-Qing Zhang"
+      },
+      {
+        "name": "Shao-Mao Wang"
+      },
+      {
+        "name": "Li-Bo Li"
+      },
+      {
+        "name": "Qi Shen"
+      },
+      {
+        "name": "Sheng-Kai Liao"
+      },
+      {
+        "name": "Juan Yin"
+      },
+      {
+        "name": "Cheng-Zhi Peng"
+      },
+      {
+        "name": "Qiang Zhang"
+      },
+      {
+        "name": "Hai-Feng Jiang"
+      },
+      {
+        "name": "Han-Ning Dai"
+      },
+      {
+        "name": "Xiang-Pei Liu"
+      },
+      {
+        "name": "Yu-Ao Chen"
+      },
+      {
+        "name": "Jian-Wei Pan"
+      }
+    ],
+    "subjects": "Atomic Physics (physics.atom-ph) ; Quantum Physics (quant-ph)",
+    "author_count": 32,
+    "topics": [
+      "AMO Physics"
+    ],
+    "topic_hits": {
+      "AMO Physics": [
+        "magneto-optical trap",
+        "optical clock",
+        "optical clocks",
+        "optical lattice"
+      ]
+    },
+    "featured_authors": [
+      {
+        "name": "Yang Zhang"
+      },
+      {
+        "name": "Qucheng Miao"
+      },
+      {
+        "name": "Chonghang Chen"
+      },
+      {
+        "name": "Xiang-Pei Liu"
+      },
+      {
+        "name": "Yu-Ao Chen"
+      },
+      {
+        "name": "Jian-Wei Pan"
+      }
+    ],
+    "summaries": {
+      "en": "A continuous atomic-beam optical lattice clock using 88Sr eliminates interrogation dead time and Dick noise, demonstrating a fractional frequency instability upper bound below 2×10^-18 at averaging times over 20,000 s via a 750 km fiber link comparison.",
+      "zh": "一台采用88Sr的连续原子束光晶格钟消除了 interrogation 死时间和Dick噪声，通过750公里光纤链路比对，在超过20,000秒的平均时间下实现了低于2×10^-18的分数频率不稳定度上限。",
+      "ja": "88Srを用いた連続原子ビーム光格子時計は問い合わせのデッドタイムとディック雑音を排除し、750kmの光ファイバーリンクによる比較で20,000秒以上の平均時間において2×10^-18未満の fractional frequency instability の上限を実証した。"
+    },
+    "summary_source": "deepseek"
+  },
+  {
+    "id": "2612.16835",
+    "category": "physics",
+    "title": "Photon statistics of spatially structured phase-conjugated light",
+    "abstract": "Stimulated parametric down-conversion offers an all-optical approach to phase conjugation through nonlinear optical interactions. To characterize the photon statistics of spatially structured phase-conjugated fields generated through this process, we develop a multimode quantum theoretical model combining the spatial decomposition of the nonlinear interaction with the quantum theory of parametric amplification. Our model shows that the phase-conjugated field is described by a multimode product of displaced thermal states, with each spatial mode characterized by a mode-dependent squeezing parameter. Experimentally, we phase conjugate Laguerre-Gaussian and angular modes and measure the mean stimulated photon number, finding good agreement with our theoretical predictions. Combining these measurements with our model, we estimate the Mandel parameter of the phase-conjugated fields, revealing a mode-dependent variation across the Laguerre-Gaussian basis, in contrast to its uniform behavior across the angular basis. These results establish spatial mode structure as a controllable degree of freedom for engineering the photon statistics of nonlinear phase-conjugated light, providing a quantum theoretical framework for understanding and designing structured-light transformations in quantum optical applications.",
+    "url": "https://arxiv.org/abs/2612.16835",
+    "authors": [
+      {
+        "name": "Aaron A. Aguilar-Cardoso"
+      },
+      {
+        "name": "Tobey J.B. Luck"
+      },
+      {
+        "name": "Manuel F. Ferrer-Garcia"
+      },
+      {
+        "name": "Cheng Li"
+      },
+      {
+        "name": "Jeremy Upham"
+      },
+      {
+        "name": "Jeff S. Lundeen"
+      },
+      {
+        "name": "Robert W. Boyd"
+      }
+    ],
+    "subjects": "Optics (physics.optics)",
+    "author_count": 7,
+    "topics": [
+      "Nonlinear Optics",
+      "Quantum Optics & Quantum Computing"
+    ],
+    "topic_hits": {
+      "Nonlinear Optics": [
+        "nonlinear optical"
+      ],
+      "Quantum Optics & Quantum Computing": [
+        "down-conversion",
+        "parametric down-conversion",
+        "quantum optical"
+      ]
+    },
+    "featured_authors": [
+      {
+        "name": "Aaron A. Aguilar-Cardoso"
+      },
+      {
+        "name": "Tobey J.B. Luck"
+      },
+      {
+        "name": "Manuel F. Ferrer-Garcia"
+      },
+      {
+        "name": "Jeremy Upham"
+      },
+      {
+        "name": "Jeff S. Lundeen"
+      },
+      {
+        "name": "Robert W. Boyd"
+      }
+    ],
+    "summaries": {
+      "en": "A multimode quantum model shows that spatially structured phase-conjugated light from stimulated parametric down-conversion is a multimode product of displaced thermal states with mode-dependent squeezing, and Mandel-parameter measurements reveal mode-dependent statistics across the Laguerre-Gaussian basis but uniform behavior across the angular basis.",
+      "zh": "一个多模量子模型表明，受激参量下转换产生的空间结构相位共轭光是由具有模式相关压缩的位移热态构成的多模乘积，而曼德尔参数测量显示其在拉盖尔-高斯基下随模式变化、在角向基下则保持一致。",
+      "ja": "多モード量子モデルにより、誘導パラメトリック下方変換で生成される空間構造を持つ位相共役光はモード依存のスクイーズングを持つ変位熱状態の多モード積で記述され、マンデルパラメータの測定からラゲール・ガウス基底ではモード依存の変動が、角度基底では一様な振る舞いが明らかになった。"
+    },
+    "summary_source": "deepseek"
+  },
+  {
+    "id": "2612.16906",
+    "category": "physics",
+    "title": "Development of an S-band parallel-coupled polarizable transverse deflecting cavity",
+    "abstract": "Transverse deflecting cavities (TDCs) are important tools for beam manipulation and diagnostics, as they imprint a time-dependent transverse kick on a charged bunch via radio-frequency (RF) electromagnetic fields in transverse modes. The polarization, defined by the orientation of the electric field, is a key figure of merit of a TDC, as it determines the deflection direction. In conventional TDCs, the polarization is fixed by separating the orthogonally degenerate modes using asymmetric cell geometries and by employing mode launchers that couple the input RF power to the desired mode. Recently, the requirements of multi-dimensional phase space reconstruction for advanced beam diagnostics and high-speed pencil beam scanning in proton therapy have driven the development of novel TDCs with variable polarization. We therefore propose an S-band parallel-coupled TDC, in which two chains of asymmetric cells providing horizontal and vertical deflections are independently fed by waveguides, allowing the polarization to be controlled by adjusting their relative amplitude and phase. This design offers several advantages, including high fabrication feasibility, single-frequency operation, compactness, and high shunt impedance. Two prototype structures are currently under development to demonstrate the key technologies and to perform proof-of-principle experiments in a free-electron-laser facility. This manuscript presents the detailed design of the polarizable TDC system.",
+    "url": "https://arxiv.org/abs/2612.16906",
+    "authors": [
+      {
+        "name": "Qizhang Huang"
+      },
+      {
+        "name": "Linlin Wei"
+      },
+      {
+        "name": "Jiahang Shao"
+      },
+      {
+        "name": "Zongbin Li"
+      },
+      {
+        "name": "Yong Yu"
+      },
+      {
+        "name": "Jitao Sun"
+      },
+      {
+        "name": "Wei Wei"
+      },
+      {
+        "name": "Wei Wang"
+      },
+      {
+        "name": "Jiayue Yang"
+      },
+      {
+        "name": "Weiqing Zhang"
+      },
+      {
+        "name": "Xueming Yang"
+      },
+      {
+        "name": "Hao Zha"
+      },
+      {
+        "name": "Jiaru Shi"
+      },
+      {
+        "name": "Huaibi Chen"
+      }
+    ],
+    "subjects": "Accelerator Physics (physics.acc-ph)",
+    "author_count": 14,
+    "topics": [
+      "Integrated Optics"
+    ],
+    "topic_hits": {
+      "Integrated Optics": [
+        "waveguide",
+        "waveguides"
+      ]
+    },
+    "featured_authors": [
+      {
+        "name": "Qizhang Huang"
+      },
+      {
+        "name": "Linlin Wei"
+      },
+      {
+        "name": "Jiahang Shao"
+      },
+      {
+        "name": "Hao Zha"
+      },
+      {
+        "name": "Jiaru Shi"
+      },
+      {
+        "name": "Huaibi Chen"
+      }
+    ],
+    "summaries": {
+      "en": "The paper proposes an S-band parallel-coupled transverse deflecting cavity in which two chains of asymmetric cells for horizontal and vertical deflection are independently fed by waveguides, enabling arbitrary polarization control via relative amplitude and phase adjustment while offering high fabrication feasibility, single-frequency operation, compactness, and high shunt impedance.",
+      "zh": "该论文提出了一种S波段并联耦合横向偏转腔，其中分别用于水平和垂直偏转的两条非对称腔链由波导独立馈电，通过调节相对幅度和相位可实现偏振方向的任意控制，同时具有制造可行性高、单频工作、结构紧凑和分流阻抗高的优点。",
+      "ja": "本論文は、水平および垂直偏向用の非対称セル列を導波管で独立に給電し、その相対振幅と位相を調整することで偏光を制御できるSバンド並列結合型横偏向空洞を提案し、高い製作実現性、単一周波数動作、コンパクト性、高いシャントインピーダンスという利点を有することを示している。"
+    },
+    "summary_source": "deepseek"
+  },
+  {
+    "id": "2612.16965",
+    "category": "physics",
+    "title": "DECIPHER: A Modular Pipeline for Quantifiable Spectral Unmixing in Vibrational Hyperspectral Imaging",
+    "abstract": "Vibrational hyperspectral imaging techniques, such as hyperspectral coherent Raman scattering and vibrational photothermal imaging, provide spatially resolved spectra that reveal the biochemical organization of living systems. However, quantitatively extracting chemical information from raw hyperspectral data remains difficult due to noise, spectral crosstalk, and the lack of standardized analytical frameworks. We present Denoising Elements, Clearing Interference, and Processing Hyperspectral Endmembers for Research (DECIPHER), a modular, scripting-based pipeline for quantifiable spectral unmixing in vibrational hyperspectral imaging. By integrating recent advances in chemical imaging analysis, DECIPHER removes noise and background, identifies basis spectra of target molecules, and unmixes hyperspectral images into quantitative concentration maps. The protocol includes representative examples for stimulated Raman scattering (SRS), coherent anti-Stokes Raman scattering (CARS), and mid-infrared photothermal (MIP) imaging, illustrating its broad applicability across vibrational imaging modalities and sample types. Step-by-step operation, parameter optimization, and troubleshooting are provided for each step. DECIPHER establishes an accessible workflow for analyzing vibrational hyperspectral imaging data, enabling reproducible, quantifiable, and comparable chemical mapping. All procedures are open access on GitHub with multi-platform support, including MATLAB and Python. DECIPHER is particularly suited for researchers in biophotonics, analytical chemistry, and bioengineering who develop or use vibrational hyperspectral imaging and seek robust workflows to extract chemical information.",
+    "url": "https://arxiv.org/abs/2612.16965",
+    "authors": [
+      {
+        "name": "Mark Cherepashensky"
+      },
+      {
+        "name": "Guangrui Ding"
+      },
+      {
+        "name": "Chinmayee Vallabh Prabhu Dessai"
+      },
+      {
+        "name": "Dingcheng Sun"
+      },
+      {
+        "name": "Le Wang"
+      },
+      {
+        "name": "Mingsheng Li"
+      },
+      {
+        "name": "Qing Xia"
+      },
+      {
+        "name": "Ji-Xin Cheng"
+      },
+      {
+        "name": "Haonan Lin"
+      }
+    ],
+    "subjects": "Optics (physics.optics) ; Chemical Physics (physics.chem-ph)",
+    "author_count": 9,
+    "topics": [
+      "Other Optics"
+    ],
+    "topic_hits": {
+      "Other Optics": [
+        "optics",
+        "photonic",
+        "photonics"
+      ]
+    },
+    "featured_authors": [
+      {
+        "name": "Mark Cherepashensky"
+      },
+      {
+        "name": "Guangrui Ding"
+      },
+      {
+        "name": "Chinmayee Vallabh Prabhu Dessai"
+      },
+      {
+        "name": "Qing Xia"
+      },
+      {
+        "name": "Ji-Xin Cheng"
+      },
+      {
+        "name": "Haonan Lin"
+      }
+    ],
+    "summaries": {
+      "en": "DECIPHER is a modular, open-source scripting pipeline that denoises, removes background, identifies basis spectra, and unmixes vibrational hyperspectral imaging data into quantitative concentration maps, demonstrated for SRS, CARS, and MIP imaging.",
+      "zh": "DECIPHER是一个模块化的开源脚本流水线，可对振动高光谱成像数据进行去噪、背景去除、基谱识别和解混，生成定量浓度图，并已在SRS、CARS和MIP成像中示范应用。",
+      "ja": "DECIPHERは、振動ハイパースペクトルイメージングデータのノイズ除去、バックグラウンド除去、基底スペクトル同定、アンミキシングを経て定量的な濃度マップを生成するモジュール式のオープンソーススクリプトパイプラインであり、SRS、CARS、MIPイメージングで実証されている。"
+    },
+    "summary_source": "deepseek"
+  },
+  {
+    "id": "2612.17102",
+    "category": "physics",
+    "title": "Tailoring Ultrafast Optothermal and Surface Plasmon Polariton Regimes in Nickel via Double-Pulse Femtosecond Excitation and Neural Surrogate Modelling",
+    "abstract": "Ultrafast double-pulse laser irradiation provides a versatile methodology of tailoring transient electronic excitation, lattice heating, and surface plasmon polariton propagation on transition-metal surfaces, however, identifying optimal operating regimes across coupled optical, thermal and plasmonic metrics remains computationally demanding. In this work, we investigate the multiscale response of bulk nickel across irradiation wavelengths {\\lambda}_L e [248, 1030] nm and interpulse delays {\\Delta}{\\tau} e [0, 10] ps up to the melting threshold by coupling an eight-output deep neural network surrogate with analytical air-Ni SPP dispersion relations. An efficient feedforward surrogate reproduces all eight thermophysical and transient dielectric quantities across dense parameter grids with high precision, resolving the spectral crossover from ultraviolet/visible 3d to sp interband absorption to near-infrared Drude-dominated metallic reflection alongside electron-phonon thermalization dynamics on the ~1-2 ps timescale. Moreover, the predicted melting thresholds (~0.06-0.16\\ {J/cm}^2), absorptivity profiles and relaxation dynamics agree quantitatively with established single- and double-pulse experimental and theoretical results across ultraviolet to near-infrared regimes. The evaluation of normalized indices across the ({\\lambda}L, {\\Delta}{\\tau}) plane reveals five physically distinct multi-objective operating regimes characterising energy-efficient surface structuring, non-equilibrium hot-electron and magneto-plasmonic modulation, pulse-to-pulse coupling stability and coherent multi-cycle SPP propagation for uniform laser-induced periodic surface structures and tightly confined near field sensing.",
+    "url": "https://arxiv.org/abs/2612.17102",
+    "authors": [
+      {
+        "name": "George D. Tsibidis"
+      }
+    ],
+    "subjects": "Optics (physics.optics) ; Materials Science (cond-mat.mtrl-sci); Other Condensed Matter (cond-mat.other); Computational Physics (physics.comp-ph)",
+    "author_count": 1,
+    "topics": [
+      "Optical Materials"
+    ],
+    "topic_hits": {
+      "Optical Materials": [
+        "plasmonic",
+        "polariton"
+      ]
+    },
+    "featured_authors": [
+      {
+        "name": "George D. Tsibidis"
+      }
+    ],
+    "summaries": {
+      "en": "The paper couples an eight-output deep neural network surrogate with analytical air-Ni surface plasmon polariton dispersion relations to map the ultrafast optothermal and plasmonic response of bulk nickel over 248–1030 nm wavelengths and 0–10 ps interpulse delays, reproducing melting thresholds, absorptivity profiles and relaxation dynamics consistent with experiments and identifying five distinct multi-objective operating regimes for surface structuring, hot-electron and magneto-plasmonic modulation, pulse-to-pulse stability and coherent SPP propagation.",
+      "zh": "该论文将八输出深度神经网络代理模型与空气-镍表面等离极化激元解析色散关系相结合，在248–1030 nm波长和0–10 ps脉冲间隔范围内映射块体镍的超快光热与等离激元响应，重现了与实验一致的熔化阈值、吸收率分布和弛豫动力学，并识别出五种物理上不同的多目标工作区间，可用于表面结构化、热电子与磁等离激元调制、脉冲间稳定性以及相干SPP传播。",
+      "ja": "本論文は、8出力の深層ニューラルネットワークサロゲートと空気-ニッケル表面プラズモンポラリトンの解析的分散関係を結合し、248～1030 nmの波長および0～10 psのパルス間遅延にわたってバルクニッケルの超高速光熱・プラズモン応答をマッピングし、実験と整合する融解閾値・吸収率分布・緩和ダイナミクスを再現するとともに、表面構造化、ホットエレクトロンおよび磁気プラズモン変調、パルス間安定性、コヒーレントSPP伝播のための5つの物理的に異なる多目的動作領域を同定した。"
+    },
+    "summary_source": "deepseek"
+  },
+  {
+    "id": "2612.17116",
+    "category": "physics",
+    "title": "Strong ion partitioning at diffuse liquid-liquid interfaces in lattice-Boltzmann electrokinetics",
+    "abstract": "Ions that partition between immiscible liquids can charge the interface between them. The partition is set by the Gibbs transfer energy, which for small ions between water and an organic solvent can reach ten times the thermal energy $k_\\mathrm{B}T$ or more. In lattice-Boltzmann simulations, this energy changes across a diffuse interface a few cells wide, where existing ion fluxes distort the equilibrium or require many ion updates per fluid step. Of four link fluxes compared in a colour-gradient lattice-Boltzmann model, the Scharfetter-Gummel flux, like the harmonic mean, reproduces the equilibrium across a flat interface about four cells wide for transfer energies up to 30 $k_\\mathrm{B}T$, with one ion update per fluid step even at a raised ion diffusivity. It also gives the exact drift under a uniform force, and its largest stable time step follows from its link coefficients. Existing lattice models can adopt it for ion transport by changing only the flux formula. Steady ion transport and electro-osmotic flow agree with reference solutions. Cancelling the opposing transfer-energy forces on ions and fluid before discretising conserves the total momentum in a periodic simulation of a charged drop in an applied field, whereas discretising them separately does not. At a solid wall, a wetting gradient imposed only where the interface meets the wall sets the contact angle without disturbing the ions along the rest of the wall. The model assumes a uniform permittivity, and the ions do not change the interfacial tension.",
+    "url": "https://arxiv.org/abs/2612.17116",
+    "authors": [
+      {
+        "name": "Alexander Reinauer"
+      },
+      {
+        "name": "Christian Holm"
+      }
+    ],
+    "subjects": "Computational Physics (physics.comp-ph) ; Soft Condensed Matter (cond-mat.soft); Fluid Dynamics (physics.flu-dyn)",
+    "author_count": 2,
+    "topics": [
+      "Optical Materials"
+    ],
+    "topic_hits": {
+      "Optical Materials": [
+        "permittivity"
+      ]
+    },
+    "featured_authors": [
+      {
+        "name": "Alexander Reinauer"
+      },
+      {
+        "name": "Christian Holm"
+      }
+    ],
+    "summaries": {
+      "en": "The Scharfetter-Gummel flux in a colour-gradient lattice-Boltzmann model accurately reproduces ion partitioning across diffuse liquid-liquid interfaces for transfer energies up to 30 k_BT with one ion update per fluid step, and cancelling opposing transfer-energy forces before discretisation conserves total momentum.",
+      "zh": "在彩色梯度格子玻尔兹曼模型中，Scharfetter-Gummel 通量能够在传递能高达 30 k_BT 时准确再现离子在弥散液-液界面上的分配，每个流体步只需一次离子更新，并且在离散化之前抵消相反的传递能力力可守恒总动量。",
+      "ja": "カラーグラディエント格子ボルツマンモデルにおいて、Scharfetter-Gummel 流束は最大 30 k_BT の移動エネルギーに対して拡散液-液界面でのイオン分配を正確に再現し、流体ステップあたり 1 回のイオン更新で済み、離散化前に逆向きの移動エネルギー力を相殺することで全運動量が保存される。"
+    },
+    "summary_source": "deepseek"
+  },
+  {
+    "id": "2612.17266",
+    "category": "physics",
+    "title": "Quasinormal modes, regularized quasinormal modes and quantum commutators from ordinary FDTD simulations",
+    "abstract": "Quasinormal modes (QNMs) describe open optical cavities and, once quantized, enable ab initio quantum optics models. Their use is limited by specialized frequency-domain solvers and by the regularized fields that the quantized theory requires. We show that ordinary finite-difference time-domain (FDTD) simulations remove both limitations. A single dipole run yields the normalized QNMs, by harmonic inversion and Green-function residues, without an eigensolver or a normalization integral, and two short background runs per mode give the regularized QNMs at all frequencies. We verify the approach against exact solutions in one dimension and for a dielectric sphere, and apply it to photonic-crystal cavities in a 3D slab, including one coupled to an open waveguide. The regularized QNMs give the QNM commutator and the waveguide $\\beta$ factor. For an L3 cavity, the quantized theory reproduces the classical Purcell factor to 0.4\\%, with no adjustable parameters.",
+    "url": "https://arxiv.org/abs/2612.17266",
+    "authors": [
+      {
+        "name": "S. Hughes"
+      }
+    ],
+    "subjects": "Optics (physics.optics)",
+    "author_count": 1,
+    "topics": [
+      "Integrated Optics",
+      "Quantum Optics & Quantum Computing"
+    ],
+    "topic_hits": {
+      "Integrated Optics": [
+        "waveguide"
+      ],
+      "Quantum Optics & Quantum Computing": [
+        "quantum optics"
+      ]
+    },
+    "featured_authors": [
+      {
+        "name": "S. Hughes"
+      }
+    ],
+    "summaries": {
+      "en": "Ordinary finite-difference time-domain simulations, using harmonic inversion of a single dipole run and two short background runs per mode, extract normalized and regularized quasinormal modes without specialized eigensolvers, enabling ab initio quantum optics models and reproducing the classical Purcell factor of an L3 photonic-crystal cavity to within 0.",
+      "zh": "普通时域有限差分（FDTD）模拟通过单次偶极子运行并结合谐振反演、以及每个模式两次短背景运行，无需专门的本征求解器即可提取归一化和正则化的准正规模，从而支撑从头算量子光学模型，并在无任何可调参数的情况下将L3光子晶体腔的经典珀塞尔因子复现到0.",
+      "ja": "通常の有限差分時間領域（FDTD）シミュレーションは、単一ダイポール実行の調和反転とモードごとに2回の短いバックグラウンド実行により、専用の固有値ソルバーなしで規格化および正則化された準固有モードを抽出でき、ab initio量子光学モデルを可能にし、調整可能なパラメータなしでL3フォトニック結晶共振器の古典的パーセル因子を0."
+    },
+    "summary_source": "deepseek"
+  },
+  {
+    "id": "2612.15889",
+    "category": "quant-ph",
+    "title": "Quantum simulation of the $\\mathbb{Z}_3$ chiral clock model with globally driven Rydberg atom arrays",
+    "abstract": "The $\\mathbb{Z}_3$ chiral clock model is the minimal lattice model that hosts parafermion edge modes, the interacting $\\mathbb{Z}_n$ generalization of Majorana modes. We show how a globally driven Rydberg atom array realizes this model in its low-energy sector. A logical qutrit is encoded in the single-excitation manifold of a triangular three-atom cell. The global Rabi drive generates the transverse field and a common rotation of the unit cells makes the effective qutrit-qutrit interaction chiral. The $\\mathbb{Z}_3$ symmetry broken by the bond geometry is restored by two Rabi-dressed ancilla atoms per bond, whose adiabatic response cancels the two-body $\\mathbb{Z}_3$-breaking terms, and by per-vertex detuning offsets that absorb the one-body $\\mathbb{Z}_3$-breaking remainder. We use a realistic parameter regime achievable in present-day experiments. The exact diagonalization of the full microscopic Rydberg Hamiltonian demonstrates excellent agreement between its low-energy spectrum and the full spectrum of the chiral clock model. In noiseless simulations, a global anneal prepares the low-energy ordered manifold. Time-programmable per-atom detunings prepare clock configurations whose subsequent quench dynamics closely follow the target model. Both demonstrated preparation protocols exceed the platform's quoted total programmed-duration limit.",
+    "url": "https://arxiv.org/abs/2612.15889",
+    "authors": [
+      {
+        "name": "Denis V. Kurlov"
+      },
+      {
+        "name": "Anatoliy I. Lotkov"
+      },
+      {
+        "name": "Valerii K. Kozin"
+      },
+      {
+        "name": "Chayma Bouazza"
+      },
+      {
+        "name": "Jelena Klinovaja"
+      },
+      {
+        "name": "Daniel Loss"
+      }
+    ],
+    "subjects": "Quantum Physics (quant-ph) ; Mesoscale and Nanoscale Physics (cond-mat.mes-hall)",
+    "author_count": 6,
+    "topics": [
+      "AMO Physics"
+    ],
+    "topic_hits": {
+      "AMO Physics": [
+        "rydberg"
+      ]
+    },
+    "featured_authors": [
+      {
+        "name": "Denis V. Kurlov"
+      },
+      {
+        "name": "Anatoliy I. Lotkov"
+      },
+      {
+        "name": "Valerii K. Kozin"
+      },
+      {
+        "name": "Chayma Bouazza"
+      },
+      {
+        "name": "Jelena Klinovaja"
+      },
+      {
+        "name": "Daniel Loss"
+      }
+    ],
+    "summaries": {
+      "en": "A globally driven Rydberg atom array with triangular three-atom qutrit cells, ancilla-assisted symmetry restoration, and per-vertex detuning offsets is shown by exact diagonalization of the full microscopic Hamiltonian to faithfully realize the low-energy physics of the Z3 chiral clock model, including its parafermion edge modes, with anneal and quench protocols demonstrated in a realistic parameter regime.",
+      "zh": "通过三角三原子量子三态单元、辅助原子恢复对称性以及逐顶点失谐偏移，全局驱动的里德堡原子阵列在全微观哈密顿量的精确对角化下被证明能够忠实实现Z3手征钟模型低能物理（包括其仲费米子边缘模式），并在现实参数范围内演示了退火与淬火制备协议。",
+      "ja": "三角形三原子量子三状態セル、補助原子による対称性回復、頂点ごとのデチューニングオフセットを用いた globally driven リドバーグ原子配列が、全微視的ハミルトニアンの厳密対角化によりZ3カイラルクロック模型の低エネルギー物理（パラフェルミオン端モードを含む）を忠実に実現することを示し、現実的なパラメータ領域でアニールおよびクエンチの準備プロトコルを実証した。"
+    },
+    "summary_source": "deepseek"
+  },
+  {
+    "id": "2612.15948",
+    "category": "quant-ph",
+    "title": "Ultrafast wireless charging and high ergotropy in Maxwell fish-eye quantum batteries",
+    "abstract": "We propose and theoretically demonstrate a novel quantum battery designed to achieve ultrafast wireless charging and high ergotropy. The system integrates a charger and a battery with a two-dimensional (2D) Maxwell fish-eye lens. By strongly coupling the charger and the battery to cavity fields that utilize multimode interference, a directional flying photon wave packet is synthesized. The mechanism enables long-distance energy transfer without direct interaction or entanglement, effectively converting localized synchronous oscillation into propagating energy transport. This architecture offers three critical advantages over conventional quantum batteries: (i) high ergotropy extraction ratio even under dissipation, (ii) ultrafast wireless charging, and (iii) supports sequential multi-load charging via repeated excitation of the charger. Our work provides an efficient, scalable route for wireless quantum battery charging and opens new perspectives for multimode quantum optics in energy storage.",
+    "url": "https://arxiv.org/abs/2612.15948",
+    "authors": [
+      {
+        "name": "Zhe-Qi Yang"
+      },
+      {
+        "name": "Xiao-Yu Bi"
+      },
+      {
+        "name": "Zhi-Rong Zhong"
+      }
+    ],
+    "subjects": "Quantum Physics (quant-ph)",
+    "author_count": 3,
+    "topics": [
+      "Quantum Optics & Quantum Computing"
+    ],
+    "topic_hits": {
+      "Quantum Optics & Quantum Computing": [
+        "quantum optics"
+      ]
+    },
+    "featured_authors": [
+      {
+        "name": "Zhe-Qi Yang"
+      },
+      {
+        "name": "Xiao-Yu Bi"
+      },
+      {
+        "name": "Zhi-Rong Zhong"
+      }
+    ],
+    "summaries": {
+      "en": "The paper proposes a quantum battery based on a two-dimensional Maxwell fish-eye lens that achieves ultrafast wireless charging and high ergotropy through multimode-interference-mediated directional photon wave packets enabling long-distance energy transfer without direct interaction or entanglement.",
+      "zh": "该论文提出了一种基于二维麦克斯韦鱼眼透镜的量子电池，通过多模干涉产生的定向光子波包实现无需直接相互作用或纠缠的长距离能量传输，从而实现超快无线充电和高（ergotropy）可用功。",
+      "ja": "本論文は、二次元マクスウェル魚眼レンズに基づく量子電池を提案し、多モード干渉による指向性光子波束を介して直接相互作用やエンタングルメントなしに長距離エネルギー転送を実現することで、超高速ワイヤレス充電と高いエルゴトロピーを達成する。"
+    },
+    "summary_source": "deepseek"
+  },
+  {
+    "id": "2612.16536",
+    "category": "quant-ph",
+    "title": "Polarimetry as a tool for probing of gravity",
+    "abstract": "We compute the gravitational interaction between two counter-propagating laser pulses and show that it couples their polarizations, so that each pulse acquires a phase that depends on the helicity of the other. When one pulse is circularly polarized, it rotates the polarization of the other, giving rise to a photonic gravitational Faraday (Skrotskii) effect. We suggest experimental schemes in which this coupling allows us to distinguish between quantum and classical gravity. We estimate the signal-to-noise ratios of the corresponding polarization measurements and discuss possible enhancements. The analysis shows that polarimetry can, in principle, discriminate between quantum and classical descriptions of gravity.",
+    "url": "https://arxiv.org/abs/2612.16536",
+    "authors": [
+      {
+        "name": "V. Stefanov"
+      },
+      {
+        "name": "I. Rybak"
+      },
+      {
+        "name": "A. Stefanov"
+      }
+    ],
+    "subjects": "Quantum Physics (quant-ph) ; General Relativity and Quantum Cosmology (gr-qc)",
+    "author_count": 3,
+    "topics": [
+      "Other Optics"
+    ],
+    "topic_hits": {
+      "Other Optics": [
+        "laser",
+        "photonic"
+      ]
+    },
+    "featured_authors": [
+      {
+        "name": "V. Stefanov"
+      },
+      {
+        "name": "I. Rybak"
+      },
+      {
+        "name": "A. Stefanov"
+      }
+    ],
+    "summaries": {
+      "en": "The paper computes the gravitational interaction between two counter-propagating laser pulses, showing that it couples their polarizations and produces a photonic gravitational Faraday (Skrotskii) effect that could, in principle, allow polarimetry to distinguish between quantum and classical descriptions of gravity.",
+      "zh": "该论文计算了两束反向传播激光脉冲之间的引力相互作用，表明这种作用会使二者的偏振相互耦合，产生光子引力法拉第（Skrotskii）效应，并指出偏振测量原则上可区分引力的量子描述与经典描述。",
+      "ja": "本論文は、逆向きに伝播する2つのレーザーパルス間の重力相互作用を計算し、それが両者の偏光を結合させて光子的重力ファラデー（Skrotskii）効果を生み出すことを示し、偏光測定によって原理的に重力の量子論的記述と古典論的記述を区別できると論じている。"
+    },
+    "summary_source": "deepseek"
+  },
+  {
+    "id": "2612.16538",
+    "category": "quant-ph",
+    "title": "Banana codes: High-Rate Planar Quantum Error Correction",
+    "abstract": "We introduce Banana codes, a family of non-CSS $[[5\\ell,2\\ell,3]]$ ($\\ell\\geq 3$) quantum error-correcting codes, exhibiting favorable qubit overhead and connectivity requirements for near-term implementations. The codes admit a highly local block-like structure, where a pair of logical qubits is supported around each of $\\ell$ five-qubit banana-shaped unit cells of a heavy-hexagonal lattice. Accordingly, the codes have a local distance 3: any number of sufficiently separated errors can be corrected with a local decoder, and the marginal probability for a logical error on any specified logical qubit is independent of the code size $\\ell$. With weight-5 stabilizers, the $40\\%$ encoding rate of Banana codes nearly saturates an asymptotic upper bound of $\\approx42.9\\%$, and exceeds the $1/3$ upper bound on weight-5, distance-3 CSS codes. Globally, the codes are defined on tori (or 1-dimensional strips or Möbius strips), which can be cut to obtain a planar code with asymptotically unchanged rate. We construct two fault-tolerant syndrome extraction circuits that preserve the high rate and locality of the codes. The first circuit has a net rate $2/11$, including syndrome and flag qubits, and a (bulk) planar connectivity graph with maximal degree four, suited for existing super-conducting qubit platforms. The second circuit uses mutual-flagging to achieve a higher net rate $1/4$, at the cost of a thickness-2 connectivity graph with maximal degree six. This circuit is suited for trapped ion and neutral atom platforms, as well as upcoming super-conducting qubit devices with top and bottom couplers. Both circuits are benchmarked in memory simulations at physical error rate $p=10^{-3}$ and different idle error rates, showing logical error rates per logical qubit per round close to those of the distance-3 surface code, while maintaining $3.1\\times$ and $4.3\\times$ improvements in net rate.",
+    "url": "https://arxiv.org/abs/2612.16538",
+    "authors": [
+      {
+        "name": "Yosi Atia"
+      },
+      {
+        "name": "Dorit Aharonov"
+      },
+      {
+        "name": "Zvika Brakerski"
+      },
+      {
+        "name": "Maor Shutman"
+      },
+      {
+        "name": "Oded Kenneth"
+      },
+      {
+        "name": "Netanel Lindner"
+      },
+      {
+        "name": "Omri Golan"
+      }
+    ],
+    "subjects": "Quantum Physics (quant-ph) ; Emerging Technologies (cs.ET)",
+    "author_count": 7,
+    "topics": [
+      "AMO Physics"
+    ],
+    "topic_hits": {
+      "AMO Physics": [
+        "neutral atom",
+        "trapped ion"
+      ]
+    },
+    "featured_authors": [
+      {
+        "name": "Yosi Atia"
+      },
+      {
+        "name": "Dorit Aharonov"
+      },
+      {
+        "name": "Zvika Brakerski"
+      },
+      {
+        "name": "Oded Kenneth"
+      },
+      {
+        "name": "Netanel Lindner"
+      },
+      {
+        "name": "Omri Golan"
+      }
+    ],
+    "summaries": {
+      "en": "Banana codes are a family of non-CSS [[5ℓ, 2ℓ, 3]] quantum error-correcting codes on heavy-hexagonal lattices that achieve a 40% encoding rate with weight-5 stabilizers, local distance 3, and fault-tolerant syndrome extraction circuits yielding net rates of 2/11 or 1/4 with near-surface-code logical error rates.",
+      "zh": "Banana码是一类定义在重六角晶格上的非CSS [[5ℓ, 2ℓ, 3]]量子纠错码，以权重为5的稳定子实现40%的编码率、局域距离3以及容错综合提取电路，其净编码率可达2/11或1/4，逻辑错误率接近距离3的表面码。",
+      "ja": "Banana符号はヘビーヘキサゴナル格子上の非CSS [[5ℓ, 2ℓ, 3]]量子誤り訂正符号の一族であり、重み5のスタビライザーで40%の符号化率、局所距離3、そしてネット符号化率2/11または1/4のフォールトトレラントなシンドローム抽出回路を実現し、距離3曲面符号に近い論理誤り率を示す。"
+    },
+    "summary_source": "deepseek"
+  },
+  {
+    "id": "2612.16547",
+    "category": "quant-ph",
+    "title": "A few digital gates exponentially improve analog quantum computation",
+    "abstract": "Local conservation laws divide the configurations of frustrated magnets, gauge theories and constrained optimization problems into topological sectors that no local move connects, and quantum annealing is trapped when the optimum lies in a sector that quantum fluctuations disfavor. We insert the logical operators of the constraint, strings that wind around the system, into the sweep as gate layers, and they enlarge the minimum gap by a factor exponential in the distance around the system. At every size studied, about $10^3$ entangling gates per run reach success probabilities comparable to or higher than those of the quantum approximate optimization algorithm, whose full run takes over $10^{12}$ gates, and annealing alone would likewise need a sweep orders of magnitude longer to match them. The method applies wherever a local constraint separates the optimum from the states that quantum fluctuations favor, as verified in seven combinatorial optimization problems and in simulated Rydberg-atom arrays on a torus and with open boundaries. Taken together, these results reveal that a few digital gates can exponentially improve analog quantum computation.",
+    "url": "https://arxiv.org/abs/2612.16547",
+    "authors": [
+      {
+        "name": "Hao Zhang"
+      },
+      {
+        "name": "Fuqiang Guo"
+      },
+      {
+        "name": "Miao Cai"
+      },
+      {
+        "name": "Yanliang Guo"
+      },
+      {
+        "name": "Zheng Yan"
+      }
+    ],
+    "subjects": "Quantum Physics (quant-ph) ; Disordered Systems and Neural Networks (cond-mat.dis-nn); Strongly Correlated Electrons (cond-mat.str-el)",
+    "author_count": 5,
+    "topics": [
+      "AMO Physics"
+    ],
+    "topic_hits": {
+      "AMO Physics": [
+        "rydberg"
+      ]
+    },
+    "featured_authors": [
+      {
+        "name": "Hao Zhang"
+      },
+      {
+        "name": "Fuqiang Guo"
+      },
+      {
+        "name": "Miao Cai"
+      },
+      {
+        "name": "Yanliang Guo"
+      },
+      {
+        "name": "Zheng Yan"
+      }
+    ],
+    "summaries": {
+      "en": "Inserting gate layers implementing the constraint's logical string operators into a quantum-annealing sweep exponentially enlarges the minimum gap and reaches, with about 10^3 entangling gates per run, success probabilities comparable to or higher than QAOA's 10^12-gate runs across seven combinatorial optimization problems and simulated Rydberg-atom arrays.",
+      "zh": "在量子退火扫描中插入实现约束逻辑弦算符的门层可指数级增大最小能隙，每次运行约10^3个纠缠门即可在七个组合优化问题及模拟的里德堡原子阵列上达到与需超过10^12个门的QAOA相当或更高的成功概率。",
+      "ja": "量子アニーリングの掃引に制約の論理ストリング演算子を実装するゲート層を挿入すると最小ギャップが指数的に拡大し、1回あたり約10^3個のエンタングルゲートで、10^12個超のゲートを要するQAOAと同等以上の成功確率を7つの組合せ最適化問題とシミュレーションしたリュードベリ原子配列で達成する。"
+    },
+    "summary_source": "deepseek"
+  },
+  {
+    "id": "2612.16600",
+    "category": "quant-ph",
+    "title": "Spectrally pure frequency-comb photon pairs through superlattice engineering",
+    "abstract": "In this work, we numerically exploit superlattice engineering in lithium niobate on insulator waveguides for generating spectrally pure photon-pair states in a frequency comb structure spanning telecommunication band. Considering type II phase matched spontaneous parametric down conversion process in a superlattice waveguide, we examine the influence of waveguide design parameters on the output biphoton spectra, thus providing a strategy for frequency domain quantum state engineering. Based on this analysis, we propose an optimized superlattice waveguide design that supports multiple high purity, spectrally factorable photon pair states arranged in a frequency comb pattern, spanning 124 nm with a channel spacing of 7 to 8 nm. The proposed source holds a strong potential for frequency domain quantum technologies, including wavelength multiplexed quantum communication and quantum spectroscopy.",
+    "url": "https://arxiv.org/abs/2612.16600",
+    "authors": [
+      {
+        "name": "Muskan Arora"
+      },
+      {
+        "name": "Romain Dalidet"
+      },
+      {
+        "name": "Sebastien Tanzilli"
+      },
+      {
+        "name": "Laurent Labonte"
+      },
+      {
+        "name": "Jasleen Lugani"
+      }
+    ],
+    "subjects": "Quantum Physics (quant-ph)",
+    "author_count": 5,
+    "topics": [
+      "Integrated Optics",
+      "Quantum Optics & Quantum Computing"
+    ],
+    "topic_hits": {
+      "Integrated Optics": [
+        "waveguide",
+        "waveguides"
+      ],
+      "Quantum Optics & Quantum Computing": [
+        "down conversion",
+        "photon pair",
+        "photon pairs"
+      ]
+    },
+    "featured_authors": [
+      {
+        "name": "Muskan Arora"
+      },
+      {
+        "name": "Romain Dalidet"
+      },
+      {
+        "name": "Sebastien Tanzilli"
+      },
+      {
+        "name": "Laurent Labonte"
+      },
+      {
+        "name": "Jasleen Lugani"
+      }
+    ],
+    "summaries": {
+      "en": "This numerical study exploits superlattice engineering in lithium niobate-on-insulator waveguides to design a source that generates multiple spectrally pure, factorable photon-pair states in a frequency-comb pattern spanning 124 nm with 7 to 8 nm channel spacing.",
+      "zh": "这项数值研究利用绝缘体上铌酸锂波导中的超晶格工程，设计出一种光源，可在124纳米范围内以7至8纳米的信道间隔产生多个频率梳状排列、频谱纯净且可因子化的光子对态。",
+      "ja": "本数値研究は、ニオブ酸リチウム・オン・インシュレータ導波路における超格子工学を活用し、124 nmの範囲にわたり7〜8 nmのチャネル間隔で周波数コム状に配列された、スペクトル的に純粋で因子化可能な複数の光子対状態を生成する光源を設計するものである。"
+    },
+    "summary_source": "deepseek"
+  },
+  {
+    "id": "2612.16672",
+    "category": "quant-ph",
+    "title": "Group-theoretical Hamiltonian framework for Q-factor scaling and classification of bound states in the continuum",
+    "abstract": "We reveal the unified origin behind previously distinct Q-factor scaling laws of bound states in the continuum. By expressing the Hamiltonian in the symmetry-adapted basis, we find both structural asymmetry and in-plane momentum to generate off-diagonal couplings between irreducible representations. From these emergent couplings, we derive the previously reported Q-factor scaling laws for structural symmetry and momentum perturbations, unifying and recontextualizing the underlying mechanisms as cross-couplings enabled by broken symmetries. Additionally, the symmetry-adapted basis provides a natural distinction between symmetry-protected BICs and accidental BICs with the former being fully decoupled from, and the latter having zero projection on the irreducible representation compatible with escaping radiation. Though motivated by photonics, the symmetry-based Hamiltonian framework is easily extended to other fields governed by mode-coupling, such as quantum systems and acoustics.",
+    "url": "https://arxiv.org/abs/2612.16672",
+    "authors": [
+      {
+        "name": "Kristian Arjas"
+      },
+      {
+        "name": "Ortwin Hess"
+      }
+    ],
+    "subjects": "Quantum Physics (quant-ph) ; Mesoscale and Nanoscale Physics (cond-mat.mes-hall); Optics (physics.optics)",
+    "author_count": 2,
+    "topics": [
+      "Other Optics"
+    ],
+    "topic_hits": {
+      "Other Optics": [
+        "optics",
+        "photonic",
+        "photonics"
+      ]
+    },
+    "featured_authors": [
+      {
+        "name": "Kristian Arjas"
+      },
+      {
+        "name": "Ortwin Hess"
+      }
+    ],
+    "summaries": {
+      "en": "By expressing the Hamiltonian in a symmetry-adapted basis, the authors show that structural asymmetry and in-plane momentum both generate off-diagonal couplings between irreducible representations, which unifies the previously distinct Q-factor scaling laws for bound states in the continuum and provides a natural distinction between symmetry-protected and accidental BICs.",
+      "zh": "作者通过将哈密顿量在对称性自适应基底下表示，发现结构不对称性和面内动量都会产生不可约表示之间的非对角耦合，从而统一了此前不同的连续域束缚态Q因子标度律，并为对称保护型BIC与偶然型BIC提供了自然区分。",
+      "ja": "著者らはハミルトニアンを対称性適応基底で表すことで、構造的非対称性と面内運動量の双方が既約表現間の非対角結合を生み出すことを示し、これにより従来別個であった連続域束縛状態のQ因子スケーリング則を統一するとともに、対称性保護BICと偶発的BICの自然な区別を与えた。"
+    },
+    "summary_source": "deepseek"
+  },
+  {
+    "id": "2612.16717",
+    "category": "quant-ph",
+    "title": "Nonlocal hybrid Rabi gate via photonic connections",
+    "abstract": "Nonlocal quantum gates, coupling remote quantum systems via photonic connections, are required for distributed quantum computing. Simultaneously, Rabi gates are essential for the discrete variable (DV), continuous-variable (CV) and hybrid DV-CV quantum technology. We propose feasible protocols to implement a crucial nonlocal Rabi gate between two distant users who share a quantum channel assisted by classical communication. The protocols combine the newly proposed cavity-QED-based conditional displacement (CD) operation, implementing Rabi-type interaction between a cavity-trapped atom and a traveling optical pulse, being then transmitted through the quantum channel, with CV quantum nondemolition (QND) coupling between light and other matter platforms. The resulting operation effectively synthesizes a CD gate at a distance between two different platforms connected by photons. To test it, we verify efficient remote preparation of quantum superposition states on both the DV and CV subsystems by quantum measurements, as well as remote creation of Wigner negativity that can resist up to $\\ge 3$ dB channel losses. The proposed schemes provide a key concept for the realization of local hybrid quantum networks between single DV atomic and solid state emitters or, more generally, qubits coupled or transduced to light, and different CV systems, including mechanical oscillators and atomic ensembles.",
+    "url": "https://arxiv.org/abs/2612.16717",
+    "authors": [
+      {
+        "name": "Michele N. Notarnicola"
+      },
+      {
+        "name": "Radim Filip"
+      }
+    ],
+    "subjects": "Quantum Physics (quant-ph)",
+    "author_count": 2,
+    "topics": [
+      "Other Optics"
+    ],
+    "topic_hits": {
+      "Other Optics": [
+        "optical",
+        "photonic"
+      ]
+    },
+    "featured_authors": [
+      {
+        "name": "Michele N. Notarnicola"
+      },
+      {
+        "name": "Radim Filip"
+      }
+    ],
+    "summaries": {
+      "en": "The paper proposes feasible protocols that use cavity-QED-based conditional displacement operations and continuous-variable quantum nondemolition couplings to implement a nonlocal hybrid Rabi gate between two distant users connected by photonic channels and classical communication, enabling remote preparation of quantum superposition states and Wigner negativity robust to at least 3 dB of channel loss.",
+      "zh": "该论文提出了可行的协议，利用基于腔QED的条件位移操作和连续变量量子非破坏耦合，在通过光子信道和经典通信连接的两个远距离用户之间实现非局域混合拉比门，从而能够远程制备量子叠加态以及可抵抗至少3 dB信道损耗的Wigner负性。",
+      "ja": "本論文は、キャビティQEDに基づく条件付き変位操作と連続変数量子非破壊結合を用いて、光子チャネルと古典通信で結ばれた2人の遠隔ユーザー間の非局所ハイブリッドRabiゲートを実装する実行可能なプロトコルを提案し、少なくとも3 dBのチャネル損失に耐えるウィグナー負性や量子重ね合わせ状態の遠隔準備を可能にする。"
+    },
+    "summary_source": "deepseek"
+  },
+  {
+    "id": "2612.16719",
+    "category": "quant-ph",
+    "title": "Polarization-mediated correlations and threshold sensitivity to truncation in nanolasers",
+    "abstract": "The cumulant expansion is widely used to estimate expectation values in systems such as nanolasers containing tens to hundreds of quantum emitters. However, predictions from truncated models can depend strongly on the truncation order. Here, we derive a compatibility condition for assessing the accuracy of models retaining coherent variables and introduce an experimentally verifiable test of their validity when estimating finite-sample averages. Most importantly, we define a residual to quantify truncation errors and show that convergence with increasing order is not necessarily monotonic. In particular, including three-particle correlations substantially reduces the predicted coherence threshold and changes the associated bifurcation compared with the two-particle model. The relative residual of the dominant slow variable drops from approximately 100% to 1%, reflecting the inclusion of polarization-mediated long-range correlations discarded by the lower-order closure. These results establish a quantitative approach to testing low-order cumulant truncations that can be extended to other systems.",
+    "url": "https://arxiv.org/abs/2612.16719",
+    "authors": [
+      {
+        "name": "Tao Wang"
+      },
+      {
+        "name": "Lei Ying"
+      },
+      {
+        "name": "Francesco Papoff"
+      }
+    ],
+    "subjects": "Quantum Physics (quant-ph) ; Optics (physics.optics)",
+    "author_count": 3,
+    "topics": [
+      "Quantum Optics & Quantum Computing"
+    ],
+    "topic_hits": {
+      "Quantum Optics & Quantum Computing": [
+        "quantum emitter",
+        "quantum emitters"
+      ]
+    },
+    "featured_authors": [
+      {
+        "name": "Tao Wang"
+      },
+      {
+        "name": "Lei Ying"
+      },
+      {
+        "name": "Francesco Papoff"
+      }
+    ],
+    "summaries": {
+      "en": "This study introduces a residual-based compatibility condition to quantify truncation errors in cumulant expansions of nanolasers, showing that including three-particle correlations reduces the predicted coherence threshold and changes the bifurcation relative to the two-particle model, with the dominant slow variable's relative residual dropping from about 100% to 1%.",
+      "zh": "该研究提出了一种基于残差的相容性条件，用于量化纳米激光器累积量展开中的截断误差，表明纳入三粒子关联会降低预测的相干阈值并改变相对二粒子模型的分岔行为，主导慢变量的相对残差从约100%降至1%。",
+      "ja": "本研究は、ナノレーザーのキュムラント展開における打ち切り誤差を定量化する残差ベースの整合条件を導入し、3粒子相関を含めると予測されるコヒーレンス閾値が低下し2粒子モデルと比べて分岐が変化すること、主要な遅い変数の相対残差が約100%から1%に減少することを示した。"
+    },
+    "summary_source": "deepseek"
+  },
+  {
+    "id": "2612.16750",
+    "category": "quant-ph",
+    "title": "Deterministic generation of quantum light by single free electrons",
+    "abstract": "The generation of designated multiphoton states of light on demand holds great potential for quantum sensing, metrology, and information processing. However, the weak optical nonlinearity of conventional materials limits the efficiency of their generation. Here, we propose a scheme for the deterministic generation of multiphoton quantum light that exploits the effective optical nonlinearity provided by the intrinsic dispersion of free electrons. Specifically, by combining successive interactions of a single electron with one or two optical waveguides under conditions of matched electron and light propagation times between interaction regions, we predict five-photon Fock and NOON states with fidelities of 99.8\\% and 93\\%, respectively, in the single-mode limit. We further examine the feasibility of our approach in realistic dielectric waveguides, including the effect of coupling to undesired optical modes. Our approach does not require external illumination, pre-shaping of the incident electron wave function, or post-selection of the inelastically scattered electrons, thus opening the possibility of generating such states at high rates in laser-free configurations using sub-nanoampere electron beams.",
+    "url": "https://arxiv.org/abs/2612.16750",
+    "authors": [
+      {
+        "name": "Andrea Alessandrini"
+      },
+      {
+        "name": "Cruz I. Velasco"
+      },
+      {
+        "name": "Valerio Di Giulio"
+      },
+      {
+        "name": "Hao Jeng"
+      },
+      {
+        "name": "F. Javier Garc\\'ıa de Abajo"
+      }
+    ],
+    "subjects": "Quantum Physics (quant-ph)",
+    "author_count": 5,
+    "topics": [
+      "Integrated Optics"
+    ],
+    "topic_hits": {
+      "Integrated Optics": [
+        "waveguide",
+        "waveguides"
+      ]
+    },
+    "featured_authors": [
+      {
+        "name": "Andrea Alessandrini"
+      },
+      {
+        "name": "Cruz I. Velasco"
+      },
+      {
+        "name": "Valerio Di Giulio"
+      },
+      {
+        "name": "Hao Jeng"
+      },
+      {
+        "name": "F. Javier Garc\\'ıa de Abajo"
+      }
+    ],
+    "summaries": {
+      "en": "A single free electron interacting successively with one or two optical waveguides under matched electron-light propagation times can deterministically generate five-photon Fock and NOON states with fidelities of 99.",
+      "zh": "单个自由电子在与一个或两个光波导的连续相互作用中、在相互作用区之间电子与光传播时间匹配的条件下，可在单模极限下确定性地产生保真度分别为99.",
+      "ja": "単一の自由電子が一つまたは二つの光導波路と相互作用領域間で電子と光の伝播時間を一致させて連続的に相互作用することで、単一モード極限において99."
+    },
+    "summary_source": "deepseek"
+  },
+  {
+    "id": "2612.16784",
+    "category": "quant-ph",
+    "title": "Efficient classical training of bosonic Born machines beyond binary outputs",
+    "abstract": "Born machines are quantum generative models that learn to produce samples resembling a given dataset. Their appeal stems from near-term protocols, such as Boson Sampling and its variants, which generate samples believed to be hard to produce classically. Training Born machines on realistic quantum hardware, however, requires costly measurements to estimate the loss function and its gradients. For certain models and loss functions, training can instead be performed entirely on a classical computer, reserving quantum hardware for sampling from the trained model. Existing approaches have largely focused on binary outcomes or collision-free output regimes. In this work, we overcome these restrictions by exploiting the spectral representation of the maximum mean discrepancy, which expresses the loss in terms of the characteristic functions of the target and model distributions. This formulation accommodates integer-valued data and allows both the kernel and the underlying group structure to be chosen according to the properties of the data. For bosonic models with photon-number-resolving measurements, these characteristic functions correspond to expectation values of phase-shifter operators, which admit efficient classical estimation for Boson Sampling and displaced Gaussian Boson Sampling, even with output collisions. We demonstrate our framework on synthetic and real-world datasets using models with up to 1,024 modes and 6,297,600 parameters. Our results suggest that retaining non-binary outcomes can reduce the required number of modes without compromising training performance.",
+    "url": "https://arxiv.org/abs/2612.16784",
+    "authors": [
+      {
+        "name": "Juan Pablo Rubio Pérez"
+      },
+      {
+        "name": "Zoltán Kolarovszki"
+      },
+      {
+        "name": "Bence Bakó"
+      },
+      {
+        "name": "Zoltán Zimborás"
+      },
+      {
+        "name": "Michał Oszmaniec"
+      }
+    ],
+    "subjects": "Quantum Physics (quant-ph)",
+    "author_count": 5,
+    "topics": [
+      "Quantum Optics & Quantum Computing"
+    ],
+    "topic_hits": {
+      "Quantum Optics & Quantum Computing": [
+        "boson sampling"
+      ]
+    },
+    "featured_authors": [
+      {
+        "name": "Juan Pablo Rubio Pérez"
+      },
+      {
+        "name": "Zoltán Kolarovszki"
+      },
+      {
+        "name": "Bence Bakó"
+      },
+      {
+        "name": "Zoltán Zimborás"
+      },
+      {
+        "name": "Michał Oszmaniec"
+      }
+    ],
+    "summaries": {
+      "en": "The authors introduce a classically trainable framework for bosonic Born machines that uses the spectral representation of maximum mean discrepancy to handle integer-valued, colliding output data, enabling efficient training of models with up to 1,024 modes and 6,297,600 parameters and showing that retaining non-binary outcomes can reduce the number of modes needed.",
+      "zh": "作者提出了一种可经典训练的玻色子玻恩机框架，利用最大均值差异的谱表示来处理整数值且可能发生碰撞的输出数据，从而高效训练多达1024个模式和6297600个参数的模型，并表明保留非二元输出可以在不损失训练性能的情况下减少所需模式数。",
+      "ja": "著者らは、最大平均差異のスペクトル表現を用いて整数値かつ衝突を含む出力データを扱う、古典的に学習可能なボソニック・ボルン機械の枠組みを提案し、最大1,024モード・6,297,600パラメータのモデルの効率的な学習を実現するとともに、非二値出力を保持することで学習性能を損なわずに必要なモード数を削減できることを示した。"
+    },
+    "summary_source": "deepseek"
+  },
+  {
+    "id": "2612.17131",
+    "category": "quant-ph",
+    "title": "A Distributed Fault-Tolerant Quantum Computing Architecture Matching Monolithic Running Times",
+    "abstract": "A distributed quantum computer is composed of modules that can be fabricated, tested and replaced independently, but distributing entanglement between them can slow down quantum algorithms. We present a distributed architecture for fault-tolerant quantum computing with trapped ions based on the walking cat architecture (WCA). We show that quantum Hamiltonian simulation circuits with 418 logical qubits can be executed over 19 modules with the same expected runtime as the monolithic WCA, using Bell states with 97.6% fidelity and entanglement distribution rates of 2.1 kHz per module, close to experimentally demonstrated values.",
+    "url": "https://arxiv.org/abs/2612.17131",
+    "authors": [
+      {
+        "name": "Aharon Brodutch"
+      },
+      {
+        "name": "Andrii Maksymov"
+      },
+      {
+        "name": "Dhruv Devulapalli"
+      },
+      {
+        "name": "Jeremy Sage"
+      },
+      {
+        "name": "John Chiaverini"
+      },
+      {
+        "name": "Nicolas Delfosse"
+      }
+    ],
+    "subjects": "Quantum Physics (quant-ph)",
+    "author_count": 6,
+    "topics": [
+      "AMO Physics"
+    ],
+    "topic_hits": {
+      "AMO Physics": [
+        "trapped ion",
+        "trapped ions"
+      ]
+    },
+    "featured_authors": [
+      {
+        "name": "Aharon Brodutch"
+      },
+      {
+        "name": "Andrii Maksymov"
+      },
+      {
+        "name": "Dhruv Devulapalli"
+      },
+      {
+        "name": "Jeremy Sage"
+      },
+      {
+        "name": "John Chiaverini"
+      },
+      {
+        "name": "Nicolas Delfosse"
+      }
+    ],
+    "summaries": {
+      "en": "A distributed trapped-ion architecture based on the walking cat architecture can run fault-tolerant quantum Hamiltonian simulation circuits with 418 logical qubits across 19 modules at the same expected runtime as the monolithic version, using Bell states of 97.",
+      "zh": "一种基于“行走猫”架构的分布式囚禁离子架构，利用保真度97.",
+      "ja": "ウォーキングキャットアーキテクチャに基づく分散型のトラップイオン方式は、97."
+    },
+    "summary_source": "deepseek"
+  },
+  {
+    "id": "2612.17145",
+    "category": "quant-ph",
+    "title": "Security evaluation framework for integrated photonic components in quantum key distribution",
+    "abstract": "Integrated photonics provides a promising platform for compact, robust, and scalable quantum key distribution (QKD) systems. Current integrated QKD systems predominantly rely on standard process design kits developed for classical optical communications. Such components may satisfy conventional performance specifications while violating the device assumptions required in security proofs. This is because minor device imperfections-tolerated in classical optical communications-can introduce critical security risks in QKD systems. In this work, we introduce a framework that enables the evaluation of components in chip-based QKD. The framework combines device-level electromagnetic simulations with system-level compact modeling to characterize device non-idealities, evaluate their impact on QKD security, and assess countermeasures before chip fabrication. We demonstrate the framework through two case studies: a multimode interferometer used for passive basis selection at the receiver and a carrier-depletion phase modulator used for state preparation at the transmitter. These studies confirm that the framework provides actionable pathways to incorporate security considerations into the early stages of QKD chip design, offering practical support for the development of high-security integrated QKD systems.",
+    "url": "https://arxiv.org/abs/2612.17145",
+    "authors": [
+      {
+        "name": "Chenyu Xu"
+      },
+      {
+        "name": "Zhenbin Zhang"
+      },
+      {
+        "name": "Ziji Wang"
+      },
+      {
+        "name": "Xinze Li"
+      },
+      {
+        "name": "Zijian Li"
+      },
+      {
+        "name": "Yongqiang Du"
+      },
+      {
+        "name": "Kejin Wei"
+      }
+    ],
+    "subjects": "Quantum Physics (quant-ph)",
+    "author_count": 7,
+    "topics": [
+      "Integrated Optics"
+    ],
+    "topic_hits": {
+      "Integrated Optics": [
+        "integrated photonic",
+        "integrated photonics"
+      ]
+    },
+    "featured_authors": [
+      {
+        "name": "Chenyu Xu"
+      },
+      {
+        "name": "Zhenbin Zhang"
+      },
+      {
+        "name": "Ziji Wang"
+      },
+      {
+        "name": "Zijian Li"
+      },
+      {
+        "name": "Yongqiang Du"
+      },
+      {
+        "name": "Kejin Wei"
+      }
+    ],
+    "summaries": {
+      "en": "The paper introduces a framework that combines device-level electromagnetic simulations with system-level compact modeling to evaluate how imperfections in integrated photonic components affect the security of chip-based quantum key distribution, demonstrated through case studies of a multimode interferometer for passive basis selection and a carrier-depletion phase modulator for state preparation.",
+      "zh": "该论文提出了一种结合器件级电磁仿真与系统级紧凑建模的框架，用于评估集成光子器件缺陷对芯片级量子密钥分发安全性的影响，并以用于无源基选择的干涉仪和用于态制备的载流子耗尽相位调制器为案例进行了演示。",
+      "ja": "本論文は、デバイスレベルの電磁界シミュレーションとシステムレベルのコンパクトモデリングを組み合わせ、集積フォトニクス部品の不完全性がチップベースの量子鍵配送の安全性に与える影響を評価する枠組みを提案し、受信側の受動基底選択用マルチモード干渉計と送信側の状態生成用キャリア空乏型位相変調器の事例で実証している。"
+    },
+    "summary_source": "deepseek"
+  },
+  {
+    "id": "2612.16046",
+    "category": "eess",
+    "title": "LIFT-RAR: A wideband transmission architecture by leveraging integrated field tuning in Rydberg atomic receivers",
+    "abstract": "The vision of future communications demands an integrated space-air-ground network with stringent requirements on receiver sensitivity and power consumption. Rydberg atomic receivers (RARs) have emerged as a promising enabler due to their thermal-noise immunity and ultrahigh sensitivity. However, their practical communication potential is fundamentally constrained by limited instantaneous bandwidth. This paper proposes a wideband transmission architecture that exploits spatial advantages to compensate for the limited bandwidth by leveraging integrated field tuning in RAR (LIFT-RAR). With magnetic bias applied to the atomic array and a spatial gradient magnetic field configured, the atomic antennas are constructed as space-frequency processors via the Zeeman effect, thereby enabling orthogonal frequency division multiplexing (OFDM). We further develop a signal transmission model incorporating fluorescence detection under multiple magnetic biases, which establishes an analytical mapping from the incident wideband signal to the fluorescence response of each vapor cell. In addition, a precoding scheme tailored to the space-frequency characteristics of the LIFT-RAR is designed to support OFDM transmission. We theoretically derived the fitting accuracy of the proposed model, identified the threshold signal-to-noise ratio (SNR) conditions and the optimal number of frequency bands for achieving rate improvement under the LIFT-RAR architecture, and characterized the spectral efficiency loss induced by imperfect channel estimation. The proposed architecture and methods significantly enhance the applicability of RARs in practical scenarios.",
+    "url": "https://arxiv.org/abs/2612.16046",
+    "authors": [
+      {
+        "name": "Jindiao Huang"
+      },
+      {
+        "name": "Haifan Yin"
+      },
+      {
+        "name": "Liangcheng Han"
+      }
+    ],
+    "subjects": "Signal Processing (eess.SP)",
+    "author_count": 3,
+    "topics": [
+      "AMO Physics"
+    ],
+    "topic_hits": {
+      "AMO Physics": [
+        "rydberg"
+      ]
+    },
+    "featured_authors": [
+      {
+        "name": "Jindiao Huang"
+      },
+      {
+        "name": "Haifan Yin"
+      },
+      {
+        "name": "Liangcheng Han"
+      }
+    ],
+    "summaries": {
+      "en": "The paper proposes LIFT-RAR, a wideband transmission architecture that uses magnetic-bias field tuning and the Zeeman effect in Rydberg atomic arrays to turn atomic antennas into space-frequency processors, enabling OFDM transmission and thereby compensating for the limited instantaneous bandwidth of Rydberg atomic receivers.",
+      "zh": "该论文提出了LIFT-RAR宽带传输架构，利用磁场偏置调节和原子阵列中的塞曼效应将原子天线构建为空频处理器，从而支持OFDM传输，以弥补里德堡原子接收机瞬时带宽有限的缺陷。",
+      "ja": "本論文は、磁場バイアス調整と原子アレイにおけるゼーマン効果を利用して原子アンテナを空間周波数プロセッサとして構築し、OFDM伝送を可能にすることでリュードベリ原子受信機の限られた瞬時帯域幅を補償する広帯域伝送アーキテクチャLIFT-RARを提案する。"
+    },
+    "summary_source": "deepseek"
+  },
+  {
+    "id": "2612.16157",
+    "category": "eess",
+    "title": "Mobile channel sensing: Holography-enabled channel prediction for efficient 6G communications",
+    "abstract": "Holographic principle-enabled communication is envisioned as a revolutionary technology with the potential to transform future wireless communication systems. As a key implementation of this paradigm, the holographic interference surface (HIS) aims to explore holography-driven channel prediction strategies for building energy efficient 6G systems. The self-interference arising from quadratic terms in holograms and the parameter coupling induced by the Doppler effect constitute the two primary challenges in holographic channel prediction. To address the above issues, we propose a mobile channel sensing architecture. By adopting a dual-path quadrature holographic sampling approach, we introduce novel channel prediction strategies that circumvent the limitations of classical holographic signal processing frameworks in mobile scenarios. Applying the compressed sensing theory, we develop two distinct methods termed the linearization-based prediction (LEAP) and quadratic elimination-based prediction (QUEST). Within this architecture, the structure of reference wave matrices serves as a new source of performance gain in holography-driven channel prediction. Therefore, design criteria for reference wave matrices are provided to enhance prediction accuracy, along with several practical matrix configurations. Moreover, the lower bound of the proposed holographic predictor is derived analytically. Simulation results confirm that the proposed framework can achieve accurate prediction.",
+    "url": "https://arxiv.org/abs/2612.16157",
+    "authors": [
+      {
+        "name": "Jindiao Huang"
+      },
+      {
+        "name": "Haifan Yin"
+      },
+      {
+        "name": "Yuhao Zhang"
+      },
+      {
+        "name": "Xin Su"
+      },
+      {
+        "name": "Guojun Xiao"
+      }
+    ],
+    "subjects": "Signal Processing (eess.SP)",
+    "author_count": 5,
+    "topics": [
+      "Optical Imaging"
+    ],
+    "topic_hits": {
+      "Optical Imaging": [
+        "holographic",
+        "holography"
+      ]
+    },
+    "featured_authors": [
+      {
+        "name": "Jindiao Huang"
+      },
+      {
+        "name": "Haifan Yin"
+      },
+      {
+        "name": "Yuhao Zhang"
+      },
+      {
+        "name": "Xin Su"
+      },
+      {
+        "name": "Guojun Xiao"
+      }
+    ],
+    "summaries": {
+      "en": "The paper proposes a mobile channel sensing architecture based on dual-path quadrature holographic sampling, with two compressed-sensing-based prediction methods (LEAP and QUEST) that address self-interference from hologram quadratic terms and Doppler-induced parameter coupling, and derives reference-wave-matrix design criteria and an analytical lower bound for accurate holography-driven channel prediction in energy-efficient 6G systems.",
+      "zh": "该论文提出一种基于双路径正交全息采样的移动信道感知架构，通过基于压缩感知的LEAP和QUEST两种预测方法解决全息图二次项自干扰和多普勒效应导致的参数耦合问题，并给出参考波矩阵设计准则及预测性能下界，以实现面向节能6G系统的精确全息驱动信道预测。",
+      "ja": "本論文は、二経路直交ホログラフィックサンプリングに基づくモバイルチャネルセンシングアーキテクチャを提案し、ホログラムの二次項による自己干渉とドップラー効果によるパラメータ結合に対処する圧縮センシングベースのLEAPとQUESTの二手法を開発するとともに、参照波行列の設計基準と予測器の下界を導出し、省エネルギ6Gシステム向けの高精度なホログラフィー駆動チャネル予測を実現する。"
+    },
+    "summary_source": "deepseek"
+  },
+  {
+    "id": "2612.16492",
+    "category": "eess",
+    "title": "HetNanoSAM2: Foundation Model-Based Nanoparticle Segmentation and Tracking for Nanomanufacturing",
+    "abstract": "Automated nanoparticle segmentation and tracking in in-situ environmental transmission electron microscopy (E-TEM) videos are critical for nanomanufacturing process monitoring and control. However, E-TEM videos of nanoparticle populations pose significant challenges to existing segmentation and tracking methods, including noisy backgrounds, low contrast, substantial heterogeneity in particle sizes and morphologies, and complex temporal dynamics. We propose HetNanoSAM2, a one-shot semi-supervised foundation model-based method that is fine-tuned using physics-guided synthetic video generation and initialized through a one-time user prompt. HetNanoSAM2 incorporates a particle-wise temporal dynamics module to maintain particle identities across frames and extract physical features that serve as quantitative proxies for nanomanufacturing process quality. Experiments on real-world E-TEM videos of nanocatalyst formation for carbon nanotube growth demonstrate the effectiveness of HetNanoSAM2 in automating high-quality nanoparticle segmentation and tracking.",
+    "url": "https://arxiv.org/abs/2612.16492",
+    "authors": [
+      {
+        "name": "Yupei Shu"
+      },
+      {
+        "name": "Md Fahim Shahriar"
+      },
+      {
+        "name": "Mostafa Bedewy"
+      },
+      {
+        "name": "Ahmed Aziz Ezzat"
+      }
+    ],
+    "subjects": "Image and Video Processing (eess.IV)",
+    "author_count": 4,
+    "topics": [
+      "Optical Imaging"
+    ],
+    "topic_hits": {
+      "Optical Imaging": [
+        "microscopy"
+      ]
+    },
+    "featured_authors": [
+      {
+        "name": "Yupei Shu"
+      },
+      {
+        "name": "Md Fahim Shahriar"
+      },
+      {
+        "name": "Mostafa Bedewy"
+      },
+      {
+        "name": "Ahmed Aziz Ezzat"
+      }
+    ],
+    "summaries": {
+      "en": "HetNanoSAM2 is a one-shot semi-supervised foundation-model-based method, fine-tuned with physics-guided synthetic video generation and initialized by a single user prompt, that uses a particle-wise temporal dynamics module to segment and track nanoparticles in noisy, low-contrast in-situ E-TEM videos and extract quantitative physical features relevant to nanomanufacturing quality control.",
+      "zh": "HetNanoSAM2是一种基于基础模型的一次性半监督方法，通过物理引导的合成视频生成进行微调并以单次用户提示初始化，利用逐颗粒时序动力学模块在噪声大、低对比度的原位E-TEM视频中分割和跟踪纳米颗粒，并提取与纳米制造质量控制相关的定量物理特征。",
+      "ja": "HetNanoSAM2は、物理ガイド付き合成動画生成で微調整され、一度のユーザープロンプトで初期化されるワンショット半教師あり基盤モデル手法であり、粒子ごとの時間ダイナミクスモジュールを用いてノイズが多く低コントラストなその場E-TEM動画中のナノ粒子をセグメンテーション・追跡し、ナノ製造の品質管理に関わる定量的な物理特徴を抽出する。"
+    },
+    "summary_source": "deepseek"
+  }
+]
